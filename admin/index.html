@@ -87,6 +87,35 @@ summary{cursor:pointer;font-weight:600;color:var(--black);min-height:32px;displa
 .toast.ok{border-left-color:#0A0A0A}.toast.bad{border-left-color:var(--red)}
 .spinner{width:16px;height:16px;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
+.pf-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
+.pf-head p.lead{margin:0}
+.pf-item>summary{gap:12px}
+.pf-sum{display:flex;align-items:center;gap:14px;min-width:0;margin-right:auto}
+.pf-sum img,.pf-sum .pf-noimg{width:64px;height:48px;border-radius:8px;object-fit:cover;flex:none;background:#eee}
+.pf-sum b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pf-sum small{display:block;font-weight:400;font-size:12.5px;color:var(--ink-2)}
+.pf-sum>span{min-width:0}
+.pf-tools{display:flex;gap:8px;flex-wrap:wrap;padding:14px 0 4px}
+.pf-tools .danger{color:var(--red);border-color:rgba(188,37,34,.4);margin-left:auto}
+.pf-tools .danger:hover:not(:disabled){border-color:var(--red);background:rgba(188,37,34,.06)}
+.pf-meta3{display:grid;grid-template-columns:2fr 1fr 2fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.pf-photos-h{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0 10px}
+.pf-photos-h .lbl{font-weight:600;font-size:13.5px}.pf-photos-h small{font-weight:400;color:var(--ink-2)}
+.pf-photos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;padding-bottom:14px}
+.pf-ph{margin:0;position:relative;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#f2f2f2}
+.pf-ph.new{border-color:var(--red)}
+.pf-ph img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.pf-ph .badge{position:absolute;left:6px;top:6px}
+.pf-ph .badge.dark{background:var(--black)}
+.pf-ph-act{display:flex;border-top:1px solid var(--line);background:var(--white)}
+.pf-ph-act button{flex:1;min-height:40px;border:0;background:none;cursor:pointer;font:600 15px "Poppins",sans-serif;color:var(--black)}
+.pf-ph-act button+button{border-left:1px solid var(--line)}
+.pf-ph-act button:hover:not(:disabled){background:rgba(10,10,10,.05)}
+.pf-ph-act button:disabled{opacity:.3;cursor:default}
+.pf-ph-act .del{color:var(--red)}
+.pf-empty-ph{grid-column:1/-1;padding:20px;text-align:center;color:var(--ink-2);border:1.5px dashed var(--line);border-radius:10px;font-size:14px}
+.empty{padding:40px 20px;text-align:center;color:var(--ink-2);background:var(--white);border:1.5px dashed var(--line);border-radius:14px}
+@media (max-width:640px){.tline,.pf-meta3{grid-template-columns:1fr}.pf-tools .danger{margin-left:0}}
 .loading{padding:60px 0;text-align:center;color:var(--ink-2)}
 @media (max-width:720px){.tline{grid-template-columns:1fr}.top .repo{display:none}.top-in{gap:8px}.top .btn{padding:6px 12px}}
 @media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation-duration:.01ms!important}}
@@ -130,6 +159,7 @@ summary{cursor:pointer;font-weight:600;color:var(--black);min-height:32px;displa
     </div>
     <nav class="tabs" role="tablist">
       <button class="tab" role="tab" aria-selected="true" data-tab="images">Gambar</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="portfolio">Portofolio</button>
       <button class="tab" role="tab" aria-selected="false" data-tab="texts">Teks (ID / EN)</button>
       <button class="tab" role="tab" aria-selected="false" data-tab="contact">Kontak</button>
     </nav>
@@ -140,6 +170,13 @@ summary{cursor:pointer;font-weight:600;color:var(--black);min-height:32px;displa
       <h2>Gambar</h2>
       <p class="lead">Pilih gambar baru lalu klik <b>Simpan perubahan</b>. Foto otomatis dikompres agar website tetap cepat.</p>
       <div class="img-grid" id="imgGrid"></div>
+    </section>
+    <section class="panel hidden" id="tab-portfolio">
+      <div class="pf-head">
+        <div><h2>Portofolio</h2><p class="lead">Proyek yang sudah selesai. Foto pertama jadi sampul. Proyek tanpa foto tidak ditampilkan.</p></div>
+        <button class="btn btn-primary btn-sm" type="button" id="pfAdd">+ Tambah proyek</button>
+      </div>
+      <div id="pfList"></div>
     </section>
     <section class="panel hidden" id="tab-texts">
       <h2>Teks</h2>
@@ -183,15 +220,16 @@ var IMAGES=[
 ];
 var GROUPS=[
   ['Menu & tombol',/^(nav|cta|skip)/],['Bagian atas (hero)',/^hero/],['Layanan',/^svc/],['Tentang Kami',/^about/],
-  ['Galeri proyek',/^gal/],['Kontak',/^contact/],['Banner ajakan',/^band/],['Footer',/^footer/],['Lainnya',/./]
+  ['Portofolio (judul bagian)',/^pf/],['Galeri proyek',/^gal/],['Kontak',/^contact/],['Banner ajakan',/^band/],['Footer',/^footer/],['Lainnya',/./]
 ];
 var LABELS={
-  'skip':'Tautan "lewati ke konten" (untuk pembaca layar)','nav.home':'Menu: Beranda','nav.services':'Menu: Layanan','nav.about':'Menu: Tentang','nav.projects':'Menu: Proyek','nav.contact':'Menu: Kontak',
+  'skip':'Tautan "lewati ke konten" (untuk pembaca layar)','nav.home':'Menu: Beranda','nav.services':'Menu: Layanan','nav.about':'Menu: Tentang','nav.portfolio':'Menu: Portofolio','nav.projects':'Menu: Proyek','nav.contact':'Menu: Kontak',
   'cta.wa':'Tombol WA di header','cta.consult':'Tombol utama hero','cta.services':'Tombol kedua hero','cta.chat':'Tombol chat WA','cta.quote':'Tombol di banner merah',
   'hero.eyebrow':'Teks kecil di atas judul','hero.title':'Judul utama <small>— apit kata dengan &lt;em&gt;…&lt;/em&gt; agar berwarna merah</small>','hero.lead':'Paragraf pembuka','hero.imgAlt':'Deskripsi foto utama <small>(untuk SEO & pembaca layar)</small>','hero.badgeT':'Kartu kecil: judul','hero.badgeS':'Kartu kecil: teks',
   'svc.eyebrow':'Label bagian','svc.title':'Judul bagian','svc.lead':'Subjudul','svc.s1.t':'Layanan 1: nama','svc.s1.d':'Layanan 1: deskripsi','svc.s2.t':'Layanan 2: nama','svc.s2.d':'Layanan 2: deskripsi','svc.s3.t':'Layanan 3: nama','svc.s3.d':'Layanan 3: deskripsi','svc.s4.t':'Layanan 4: nama','svc.s4.d':'Layanan 4: deskripsi',
   'about.eyebrow':'Label bagian','about.title':'Judul bagian','about.lead':'Paragraf profil perusahaan','about.img1':'Deskripsi foto proyek 2','about.img2':'Deskripsi foto proyek 1','about.img3':'Deskripsi foto proyek 3','about.v1.t':'Nilai 1: judul','about.v1.d':'Nilai 1: teks','about.v2.t':'Nilai 2: judul','about.v2.d':'Nilai 2: teks','about.v3.t':'Nilai 3: judul','about.v3.d':'Nilai 3: teks',
   'gal.eyebrow':'Label bagian','gal.title':'Judul bagian','gal.lead':'Subjudul','gal.c1':'Keterangan foto utama','gal.c2':'Keterangan foto proyek 1','gal.c3':'Keterangan foto proyek 2','gal.c4':'Keterangan foto proyek 3',
+  'pf.eyebrow':'Label bagian','pf.title':'Judul bagian','pf.lead':'Subjudul','pf.photos':'Kata "foto" pada jumlah foto','pf.view':'Teks "lihat foto" di kartu','pf.location':'Label lokasi','pf.year':'Label tahun','pf.client':'Label klien','pf.cta':'Tombol WA di detail proyek','pf.prev':'Tombol foto sebelumnya (pembaca layar)','pf.next':'Tombol foto berikutnya (pembaca layar)','pf.close':'Tombol tutup (pembaca layar)',
   'contact.eyebrow':'Label bagian','contact.title':'Judul bagian','contact.lead':'Subjudul','contact.phone':'Label telepon','contact.addr':'Label alamat','contact.mapTitle':'Judul peta (pembaca layar)','contact.openMap':'Tombol buka Google Maps',
   'band.title':'Judul banner merah','footer.about':'Deskripsi singkat di footer','footer.services':'Judul kolom layanan','footer.rights':'Teks hak cipta',
   'wa.msg':'Pesan otomatis saat klik WhatsApp','doc.title':'Judul tab browser / Google'
@@ -204,7 +242,7 @@ var CONTACT=[
   {key:'map_query',label:'Lokasi untuk Google Maps',hint:'Alamat atau koordinat, mis. -3.4421,114.7330'}
 ];
 
-var S={token:'',owner:'',repo:'',branch:'',content:null,orig:null,contentSha:'',pendingImg:{}};
+var S={token:'',owner:'',repo:'',branch:'',content:null,orig:null,contentSha:'',pendingImg:{},pendingPf:{},previews:{}};
 
 function store(){return localStorage.getItem('bpg-admin-remember')==='1'?localStorage:sessionStorage;}
 function toast(msg,type,ms){var t=$('#toast');t.innerHTML=msg;t.className='toast show '+(type||'');clearTimeout(t._h);t._h=setTimeout(function(){t.className='toast';},ms||4500);}
@@ -268,8 +306,8 @@ function loadContent(){
   $('#loadingBox').classList.remove('hidden');
   return gh(rp()+'/contents/'+CONTENT_PATH+'?ref='+encodeURIComponent(S.branch)).then(function(f){
     S.contentSha=f.sha;S.content=JSON.parse(b64ToUtf8(f.content));
-    S.content.images=S.content.images||{};S.content.contact=S.content.contact||{};S.content.text=S.content.text||{id:{},en:{}};
-    S.orig=JSON.parse(JSON.stringify(S.content));S.pendingImg={};
+    S.content.images=S.content.images||{};S.content.contact=S.content.contact||{};S.content.text=S.content.text||{id:{},en:{}};S.content.portfolio=(Array.isArray(S.content.portfolio)?S.content.portfolio:[]).map(pfNorm);
+    S.orig=JSON.parse(JSON.stringify(S.content));S.pendingImg={};S.pendingPf={};
     renderAll();$('#loadingBox').classList.add('hidden');showTab(location.hash.slice(1)||'images');
   }).catch(function(e){$('#loadingBox').textContent='Gagal memuat content.json: '+e.message;});
 }
@@ -277,11 +315,11 @@ function imgUrl(path){return /^(https?:|data:|blob:)/.test(path)?path:'../'+path
 function rawUrl(path){return 'https://raw.githubusercontent.com/'+S.owner+'/'+S.repo+'/'+S.branch+'/'+path;}
 
 // ----- render -----
-function renderAll(){renderImages();renderTexts();renderContact();updateBar();}
+function renderAll(){renderImages();renderPf();renderTexts();renderContact();updateBar();}
 function renderImages(){
   var g=$('#imgGrid');g.innerHTML='';
   IMAGES.forEach(function(d){
-    var p=S.pendingImg[d.key],src=p?p.url:imgUrl(S.content.images[d.key]||'');
+    var p=S.pendingImg[d.key],cur=S.content.images[d.key]||'',src=p?p.url:(S.previews[cur]||imgUrl(cur));
     var c=document.createElement('article');c.className='img-card'+(p?' pending':'');
     c.innerHTML='<div class="img-prev'+(d.kind==='photo'?' photo':'')+(d.dark?' dark':'')+'"><img alt="Pratinjau '+esc(d.title)+'"></div>'+
       '<div class="img-body"><h3>'+esc(d.title)+(p?' <span class="badge">Baru</span>':'')+'</h3><p>'+esc(d.desc)+'</p>'+
@@ -337,34 +375,130 @@ function renderContact(){
 
 // ----- images -----
 function loadImg(file){return new Promise(function(res,rej){var u=URL.createObjectURL(file),i=new Image();i.onload=function(){res({img:i,url:u});};i.onerror=function(){URL.revokeObjectURL(u);rej(new Error('File bukan gambar yang valid.'));};i.src=u;});}
-function pickImage(d,file){
-  if(!/^image\/(png|jpeg|webp)$/.test(file.type)){toast('Format harus JPG, PNG, atau WEBP.','bad');return;}
-  if(file.size>20*1024*1024){toast('Ukuran file maksimal 20 MB.','bad');return;}
-  loadImg(file).then(function(o){
-    var max=d.kind==='photo'?1920:d.kind==='icon'?256:1200;
+function processImage(file,kind){
+  if(!/^image\/(png|jpeg|webp)$/.test(file.type))return Promise.reject(new Error('Format harus JPG, PNG, atau WEBP.'));
+  if(file.size>20*1024*1024)return Promise.reject(new Error('Ukuran file maksimal 20 MB.'));
+  return loadImg(file).then(function(o){
+    var max=kind==='photo'?1920:kind==='icon'?256:1200;
     var w=o.img.naturalWidth,h=o.img.naturalHeight,sc=Math.min(1,max/Math.max(w,h));
     var cw=Math.round(w*sc),ch=Math.round(h*sc);
     var cv=document.createElement('canvas');cv.width=cw;cv.height=ch;var cx=cv.getContext('2d');
-    if(d.kind==='photo'){cx.fillStyle='#fff';cx.fillRect(0,0,cw,ch);}
+    if(kind==='photo'){cx.fillStyle='#fff';cx.fillRect(0,0,cw,ch);}
     cx.drawImage(o.img,0,0,cw,ch);URL.revokeObjectURL(o.url);
-    var type=d.kind==='photo'?'image/jpeg':'image/png';
+    var type=kind==='photo'?'image/jpeg':'image/png';
     return new Promise(function(res){cv.toBlob(function(b){res(b);},type,0.85);}).then(function(blob){
       if(!blob)throw new Error('Gagal memproses gambar.');
-      var old=S.pendingImg[d.key];if(old)URL.revokeObjectURL(old.url);
-      S.pendingImg[d.key]={blob:blob,ext:type==='image/jpeg'?'jpg':'png',url:URL.createObjectURL(blob),info:cw+'×'+ch+' px · '+Math.round(blob.size/1024)+' KB'};
-      renderImages();updateBar();
+      return {blob:blob,ext:type==='image/jpeg'?'jpg':'png',url:URL.createObjectURL(blob),info:cw+'×'+ch+' px · '+Math.round(blob.size/1024)+' KB'};
     });
-  }).catch(function(e){toast(e.message,'bad');});
+  });
 }
+function pickImage(d,file){
+  processImage(file,d.kind).then(function(it){
+    var old=S.pendingImg[d.key];if(old)URL.revokeObjectURL(old.url);
+    S.pendingImg[d.key]=it;renderImages();updateBar();
+  }).catch(function(e){toast(esc(e.message),'bad');});
+}
+
+// ----- portfolio -----
+var pfOpen=new WeakMap(),pfSeq=0;
+function pfBlank(){return {title:{id:'',en:''},category:{id:'',en:''},location:'',year:'',client:'',desc:{id:'',en:''},photos:[]};}
+function pfNorm(p){
+  p=p&&typeof p==='object'?p:{};
+  ['title','category','desc'].forEach(function(k){if(typeof p[k]==='string')p[k]={id:p[k],en:''};p[k]=p[k]||{};p[k].id=p[k].id||'';p[k].en=p[k].en||'';});
+  ['location','year','client'].forEach(function(k){p[k]=p[k]==null?'':String(p[k]);});
+  p.photos=Array.isArray(p.photos)?p.photos.filter(Boolean):[];return p;
+}
+function pfSrc(ph){if(ph.indexOf('pending:')===0){var x=S.pendingPf[ph.slice(8)];return x?x.url:'';}return S.previews[ph]||imgUrl(ph);}
+function pfInput(p,key,lang,label,multi,onChange){
+  var w=document.createElement('div'),id='pf-f'+(++pfSeq);
+  w.innerHTML='<label class="lang-tag" for="'+id+'"></label>'+(multi?'<textarea rows="2" id="'+id+'"></textarea>':'<input type="text" id="'+id+'">');
+  w.querySelector('label').textContent=label;
+  var inp=w.querySelector('input,textarea');inp.value=(lang?p[key][lang]:p[key])||'';
+  inp.addEventListener('input',function(){if(lang)p[key][lang]=inp.value;else p[key]=inp.value;if(multi)autoGrow(inp);if(onChange)onChange();updateBar();});
+  return w;
+}
+function pfPair(p,key,label,multi,hint,onChange){
+  var line=document.createElement('div');line.className='tline';
+  line.innerHTML='<div class="lbl"></div>';line.firstChild.innerHTML=esc(label)+(hint?' <small>— '+esc(hint)+'</small>':'');
+  line.appendChild(pfInput(p,key,'id','INDONESIA',multi,onChange));line.appendChild(pfInput(p,key,'en','ENGLISH',multi,onChange));
+  return line;
+}
+function pfAddPhotos(p,files){
+  files=[].slice.call(files);if(!files.length)return;
+  toast('Memproses '+files.length+' foto…','',2500);
+  files.reduce(function(pr,f){return pr.then(function(){
+    return processImage(f,'photo').then(function(it){var id=Date.now().toString(36)+(++pfSeq);S.pendingPf[id]=it;p.photos.push('pending:'+id);})
+      .catch(function(e){toast(esc(f.name)+': '+esc(e.message),'bad');});
+  });},Promise.resolve()).then(function(){pfOpen.set(p,true);renderPf();updateBar();});
+}
+function renderPf(){
+  var box=$('#pfList'),list=S.content.portfolio;box.innerHTML='';
+  if(!list.length){box.innerHTML='<div class="empty">Belum ada proyek. Klik <b>+ Tambah proyek</b> untuk mulai.<br>Bagian Portofolio disembunyikan dari website selama kosong.</div>';return;}
+  list.forEach(function(p,i){
+    var d=document.createElement('details');d.className='group pf-item';d.open=pfOpen.get(p)===true;
+    d.innerHTML='<summary><span class="pf-sum"><span class="pf-noimg"></span><span><b></b><small></small></span></span></summary><div class="group-body"></div>';
+    var sumImg=d.querySelector('.pf-noimg');
+    if(p.photos[0]){var im=document.createElement('img');im.alt='';im.src=pfSrc(p.photos[0]);sumImg.replaceWith(im);}
+    var nameEl=d.querySelector('.pf-sum b'),sub=d.querySelector('.pf-sum small');
+    function refreshSum(){nameEl.textContent=(i+1)+'. '+(p.title.id||'(Proyek tanpa judul)');sub.textContent=p.photos.length+' foto'+(p.location?' · '+p.location:'')+(p.year?' · '+p.year:'')+(p.photos.length?'':' · tidak tampil di website');}
+    refreshSum();
+    var body=d.querySelector('.group-body');
+    var tools=document.createElement('div');tools.className='pf-tools';
+    tools.innerHTML='<button type="button" class="btn btn-ghost btn-sm" data-act="up"'+(i===0?' disabled':'')+'>↑ Naikkan</button>'+
+      '<button type="button" class="btn btn-ghost btn-sm" data-act="down"'+(i===list.length-1?' disabled':'')+'>↓ Turunkan</button>'+
+      '<button type="button" class="btn btn-ghost btn-sm danger" data-act="del">Hapus proyek</button>';
+    tools.addEventListener('click',function(e){
+      var b=e.target.closest('button');if(!b)return;var a=b.dataset.act;
+      if(a==='up'||a==='down'){var j=a==='up'?i-1:i+1;list.splice(i,1);list.splice(j,0,p);}
+      else if(a==='del'){if(!confirm('Hapus proyek "'+(p.title.id||'tanpa judul')+'"?'))return;list.splice(i,1);}
+      renderPf();updateBar();
+    });
+    body.appendChild(tools);
+    body.appendChild(pfPair(p,'title','Nama proyek',false,'',refreshSum));
+    body.appendChild(pfPair(p,'category','Jenis pekerjaan',false,'mis. Sondir, Boring'));
+    var m3=document.createElement('div');m3.className='pf-meta3';
+    m3.appendChild(pfInput(p,'location',null,'LOKASI',false,refreshSum));m3.appendChild(pfInput(p,'year',null,'TAHUN',false,refreshSum));m3.appendChild(pfInput(p,'client',null,'KLIEN (OPSIONAL)'));
+    body.appendChild(m3);
+    body.appendChild(pfPair(p,'desc','Deskripsi singkat',true));
+    var ph=document.createElement('div');
+    ph.innerHTML='<div class="pf-photos-h"><span class="lbl">Foto <small>— '+p.photos.length+' foto, foto pertama jadi sampul</small></span><label class="btn btn-dark btn-sm" style="margin:0">+ Tambah foto<input type="file" accept="image/png,image/jpeg,image/webp" multiple class="hidden"></label></div><div class="pf-photos"></div>';
+    ph.querySelector('input').addEventListener('change',function(ev){pfAddPhotos(p,ev.target.files);ev.target.value='';});
+    var grid=ph.querySelector('.pf-photos');
+    if(!p.photos.length)grid.innerHTML='<div class="pf-empty-ph">Belum ada foto. Bisa pilih beberapa foto sekaligus.</div>';
+    p.photos.forEach(function(src,j){
+      var f=document.createElement('figure');f.className='pf-ph'+(src.indexOf('pending:')===0?' new':'');
+      f.innerHTML='<img alt="Foto '+(j+1)+'" loading="lazy">'+(j===0?'<span class="badge dark">Sampul</span>':'')+(src.indexOf('pending:')===0?'<span class="badge" style="left:auto;right:6px">Baru</span>':'')+
+        '<div class="pf-ph-act"><button type="button" data-a="l" aria-label="Geser ke kiri"'+(j===0?' disabled':'')+'>‹</button><button type="button" data-a="r" aria-label="Geser ke kanan"'+(j===p.photos.length-1?' disabled':'')+'>›</button><button type="button" class="del" data-a="x" aria-label="Hapus foto">✕</button></div>';
+      var im=f.querySelector('img');im.src=pfSrc(src);
+      im.onerror=function(){if(src.indexOf('pending:')<0&&im.src.indexOf('raw.githubusercontent')<0)im.src=rawUrl(src);};
+      f.querySelector('.pf-ph-act').addEventListener('click',function(e){
+        var b=e.target.closest('button');if(!b)return;var a=b.dataset.a;
+        if(a==='x'){p.photos.splice(j,1);}else{var k=a==='l'?j-1:j+1;p.photos.splice(j,1);p.photos.splice(k,0,src);}
+        renderPf();updateBar();
+      });
+      grid.appendChild(f);
+    });
+    body.appendChild(ph);
+    d.addEventListener('toggle',function(){pfOpen.set(p,d.open);if(d.open)d.querySelectorAll('textarea').forEach(autoGrow);});
+    box.appendChild(d);
+  });
+  box.querySelectorAll('details[open] textarea').forEach(autoGrow);
+}
+$('#pfAdd').addEventListener('click',function(){
+  var p=pfBlank();S.content.portfolio.push(p);pfOpen.set(p,true);renderPf();updateBar();
+  var last=$('#pfList').lastElementChild;last.scrollIntoView({behavior:'smooth',block:'start'});
+  var f=last.querySelector('.tline input');if(f)setTimeout(function(){f.focus({preventScroll:true});},300);
+});
 function blobToB64(b){return new Promise(function(res,rej){var r=new FileReader();r.onload=function(){res(String(r.result).split(',')[1]);};r.onerror=rej;r.readAsDataURL(b);});}
 
 // ----- dirty / bar -----
 function changedTexts(){var n=0;['id','en'].forEach(function(l){var a=S.content.text[l]||{},b=S.orig.text[l]||{};Object.keys(a).forEach(function(k){if((a[k]||'')!==(b[k]||''))n++;});});return n;}
 function changedContact(){var n=0;CONTACT.forEach(function(c){if((S.content.contact[c.key]||'')!==(S.orig.contact[c.key]||''))n++;});return n;}
-function dirty(){return !!S.orig&&(Object.keys(S.pendingImg).length+changedTexts()+changedContact())>0;}
+function changedPf(){return JSON.stringify(S.content.portfolio)!==JSON.stringify(S.orig.portfolio)?1:0;}
+function dirty(){return !!S.orig&&(Object.keys(S.pendingImg).length+changedTexts()+changedContact()+changedPf())>0;}
 function updateBar(){
   var i=Object.keys(S.pendingImg).length,t=changedTexts(),c=changedContact(),parts=[];
-  if(i)parts.push(i+' gambar');if(t)parts.push(t+' teks');if(c)parts.push(c+' kontak');
+  if(i)parts.push(i+' gambar');if(changedPf())parts.push('portofolio');if(t)parts.push(t+' teks');if(c)parts.push(c+' kontak');
   $('#pendingText').textContent='Belum disimpan: '+parts.join(', ');
   $('#saveBar').classList.toggle('show',parts.length>0);
 }
@@ -372,14 +506,18 @@ window.addEventListener('beforeunload',function(e){if(dirty()){e.preventDefault(
 $('#discardBtn').addEventListener('click',function(){
   if(!confirm('Batalkan semua perubahan yang belum disimpan?'))return;
   Object.keys(S.pendingImg).forEach(function(k){URL.revokeObjectURL(S.pendingImg[k].url);});
-  S.content=JSON.parse(JSON.stringify(S.orig));S.pendingImg={};renderAll();
+  Object.keys(S.pendingPf).forEach(function(k){URL.revokeObjectURL(S.pendingPf[k].url);});
+  S.content=JSON.parse(JSON.stringify(S.orig));S.pendingImg={};S.pendingPf={};renderAll();
 });
 
 // ----- save (single commit via Git Data API) -----
 function validate(){
   var wa=String(S.content.contact.wa_number||'').replace(/\D/g,'');
   if(!/^62\d{8,13}$/.test(wa)){showTab('contact');toast('Nomor WhatsApp harus diawali 62, contoh 6282350248531.','bad');return false;}
-  S.content.contact.wa_number=wa;return true;
+  S.content.contact.wa_number=wa;
+  for(var i=0;i<S.content.portfolio.length;i++){var p=S.content.portfolio[i];
+    if(!p.title.id.trim()){showTab('portfolio');pfOpen.set(p,true);renderPf();toast('Portofolio nomor '+(i+1)+': nama proyek (Indonesia) wajib diisi.','bad');return false;}}
+  return true;
 }
 $('#saveBtn').addEventListener('click',function(){
   if(!validate())return;
@@ -394,25 +532,30 @@ $('#saveBtn').addEventListener('click',function(){
     return keys.reduce(function(p,k){return p.then(function(){
       var it=S.pendingImg[k],path='assets/img/uploads/'+k+'-'+stamp+'.'+it.ext;
       return blobToB64(it.blob).then(function(b64){return gh(rp()+'/git/blobs',{method:'POST',body:{content:b64,encoding:'base64'}});})
-        .then(function(bl){tree.push({path:path,mode:'100644',type:'blob',sha:bl.sha});next.images[k]=path;});
+        .then(function(bl){tree.push({path:path,mode:'100644',type:'blob',sha:bl.sha});next.images[k]=path;S.previews[path]=it.url;});
     });},Promise.resolve()).then(function(){
+      var jobs=[];
+      next.portfolio.forEach(function(p){p.photos.forEach(function(ph,j){if(ph.indexOf('pending:')===0)jobs.push({p:p,j:j,id:ph.slice(8)});});});
+      return jobs.reduce(function(pr,jb){return pr.then(function(){
+        var it=S.pendingPf[jb.id],path='assets/img/portfolio/'+stamp+'-'+jb.id+'.'+it.ext;
+        return blobToB64(it.blob).then(function(b64){return gh(rp()+'/git/blobs',{method:'POST',body:{content:b64,encoding:'base64'}});})
+          .then(function(bl){tree.push({path:path,mode:'100644',type:'blob',sha:bl.sha});jb.p.photos[jb.j]=path;S.previews[path]=it.url;});
+      });},Promise.resolve());
+    }).then(function(){
       return gh(rp()+'/git/blobs',{method:'POST',body:{content:utf8ToB64(JSON.stringify(next,null,2)+'\n'),encoding:'base64'}});
     }).then(function(bl){
       tree.push({path:CONTENT_PATH,mode:'100644',type:'blob',sha:bl.sha});
       return gh(rp()+'/git/trees',{method:'POST',body:{base_tree:commit.tree.sha,tree:tree}});
     });
   }).then(function(t){
-    var parts=[];if(Object.keys(S.pendingImg).length)parts.push('gambar');if(changedTexts())parts.push('teks');if(changedContact())parts.push('kontak');
+    var parts=[];if(Object.keys(S.pendingImg).length)parts.push('gambar');if(changedPf())parts.push('portofolio');if(changedTexts())parts.push('teks');if(changedContact())parts.push('kontak');
     return gh(rp()+'/git/commits',{method:'POST',body:{message:'Admin: perbarui '+parts.join(', '),tree:t.sha,parents:[base]}});
   }).then(function(c){return gh(rp()+'/git/refs/heads/'+encodeURIComponent(S.branch),{method:'PATCH',body:{sha:c.sha}});
   }).then(function(){
-    Object.keys(S.pendingImg).forEach(function(k){var it=S.pendingImg[k];next.images[k+'__preview']=it.url;});
-    var previews={};Object.keys(S.pendingImg).forEach(function(k){previews[next.images[k]]=S.pendingImg[k].url;});
-    Object.keys(next.images).forEach(function(k){if(/__preview$/.test(k))delete next.images[k];});
-    S.content=next;S.orig=JSON.parse(JSON.stringify(next));S.pendingImg={};
+    Object.keys(S.pendingPf).forEach(function(k){var u=S.pendingPf[k].url,used=false;Object.keys(S.previews).forEach(function(p){if(S.previews[p]===u)used=true;});if(!used)URL.revokeObjectURL(u);});
+    S.content=next;S.orig=JSON.parse(JSON.stringify(next));S.pendingImg={};S.pendingPf={};
     return gh(rp()+'/contents/'+CONTENT_PATH+'?ref='+encodeURIComponent(S.branch)).then(function(f){S.contentSha=f.sha;}).catch(function(){}).then(function(){
       renderAll();
-      document.querySelectorAll('#imgGrid img').forEach(function(im,i){var p=S.content.images[IMAGES[i].key];if(previews[p])im.src=previews[p];});
       toast('<b>Tersimpan.</b> Website akan ter-update dalam ±1–2 menit. Refresh website setelahnya.','ok',7000);
     });
   }).catch(function(e){
@@ -422,7 +565,7 @@ $('#saveBtn').addEventListener('click',function(){
 
 // ----- tabs -----
 function showTab(n){
-  if(['images','texts','contact'].indexOf(n)<0)n='images';
+  if(['images','portfolio','texts','contact'].indexOf(n)<0)n='images';
   document.querySelectorAll('.tab').forEach(function(t){t.setAttribute('aria-selected',String(t.dataset.tab===n));});
   document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('hidden',p.id!=='tab-'+n);});
   if(n==='texts')document.querySelectorAll('#textGroups details[open] textarea').forEach(autoGrow);

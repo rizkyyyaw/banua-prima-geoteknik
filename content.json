@@ -76,7 +76,20 @@
       "footer.services": "Layanan",
       "footer.rights": "Hak cipta dilindungi.",
       "wa.msg": "Halo CV. Banua Prima Geoteknik, saya ingin konsultasi mengenai layanan penyelidikan tanah.",
-      "doc.title": "CV. Banua Prima Geoteknik — Solusi Geoteknik Terpercaya"
+      "doc.title": "CV. Banua Prima Geoteknik — Solusi Geoteknik Terpercaya",
+      "nav.portfolio": "Portofolio",
+      "pf.eyebrow": "Portofolio",
+      "pf.title": "Proyek yang telah kami selesaikan.",
+      "pf.lead": "Sebagian pekerjaan penyelidikan tanah yang telah kami tuntaskan. Klik proyek untuk melihat foto-fotonya.",
+      "pf.photos": "foto",
+      "pf.view": "Lihat foto proyek",
+      "pf.location": "Lokasi",
+      "pf.year": "Tahun",
+      "pf.client": "Klien",
+      "pf.cta": "Konsultasi proyek serupa",
+      "pf.prev": "Foto sebelumnya",
+      "pf.next": "Foto berikutnya",
+      "pf.close": "Tutup"
     },
     "en": {
       "skip": "Skip to content",
@@ -138,7 +151,84 @@
       "footer.services": "Services",
       "footer.rights": "All rights reserved.",
       "wa.msg": "Hello CV. Banua Prima Geoteknik, I would like to consult about your soil investigation services.",
-      "doc.title": "CV. Banua Prima Geoteknik — Trusted Geotechnical Solutions"
+      "doc.title": "CV. Banua Prima Geoteknik — Trusted Geotechnical Solutions",
+      "nav.portfolio": "Portfolio",
+      "pf.eyebrow": "Portfolio",
+      "pf.title": "Projects we have completed.",
+      "pf.lead": "A selection of soil investigation work we have delivered. Click a project to see its photos.",
+      "pf.photos": "photos",
+      "pf.view": "View project photos",
+      "pf.location": "Location",
+      "pf.year": "Year",
+      "pf.client": "Client",
+      "pf.cta": "Discuss a similar project",
+      "pf.prev": "Previous photo",
+      "pf.next": "Next photo",
+      "pf.close": "Close"
     }
-  }
+  },
+  "portfolio": [
+    {
+      "title": {
+        "id": "Penyelidikan Tanah di Tepi Sungai",
+        "en": "Riverbank Soil Investigation"
+      },
+      "category": {
+        "id": "Sondir & Boring",
+        "en": "CPT & Boring"
+      },
+      "location": "Kalimantan Selatan",
+      "year": "",
+      "client": "",
+      "desc": {
+        "id": "Pengujian tanah di area perairan sungai untuk mendapatkan data daya dukung tanah sebagai dasar perencanaan fondasi.",
+        "en": "Soil testing at a river site to obtain bearing-capacity data for foundation design."
+      },
+      "photos": [
+        "assets/img/hero-sondir-sungai.jpg",
+        "assets/img/proyek-1.jpg"
+      ]
+    },
+    {
+      "title": {
+        "id": "Uji Lapangan Area Perkebunan",
+        "en": "Plantation Site Field Testing"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Kalimantan Selatan",
+      "year": "",
+      "client": "",
+      "desc": {
+        "id": "Penyelidikan tanah di lahan perkebunan untuk perencanaan bangunan dan infrastruktur pendukung.",
+        "en": "Soil investigation on plantation land for planning buildings and supporting infrastructure."
+      },
+      "photos": [
+        "assets/img/proyek-2.jpg"
+      ]
+    },
+    {
+      "title": {
+        "id": "Uji Sondir di Lahan Terbuka",
+        "en": "CPT on Open Land"
+      },
+      "category": {
+        "id": "Sondir",
+        "en": "CPT (Sondir)"
+      },
+      "location": "Kalimantan Selatan",
+      "year": "",
+      "client": "",
+      "desc": {
+        "id": "Uji sondir untuk mengetahui perlawanan konus dan kedalaman tanah keras di lokasi rencana pembangunan.",
+        "en": "Cone penetration testing to determine cone resistance and depth of hard soil at a planned construction site."
+      },
+      "photos": [
+        "assets/img/proyek-3.jpg",
+        "assets/img/proyek-1.jpg"
+      ]
+    }
+  ]
 }
