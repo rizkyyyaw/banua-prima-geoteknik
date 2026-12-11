@@ -97,7 +97,7 @@ section{position:relative}
 
 /* Services */
 .services{background:var(--soft)}
-.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-3)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-3)}
 .svc{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:var(--space-4);transition:transform .3s var(--ease),box-shadow .3s var(--ease),border-color .3s var(--ease)}
 .svc.in:hover,.svc:hover{transform:translateY(-6px);box-shadow:0 24px 40px -28px rgba(10,10,10,.55);border-color:rgba(188,37,34,.45)}
 .svc .ic{width:72px;height:72px;border-radius:50%;border:2.5px solid var(--red);display:grid;place-items:center;margin-bottom:var(--space-3);transition:background-color .3s var(--ease)}
@@ -114,7 +114,8 @@ section{position:relative}
 .about-media figure:first-child{grid-row:span 2}
 .about-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
 .about-media figure:first-child img{aspect-ratio:auto}
-.values{display:grid;gap:var(--space-2);margin-top:var(--space-4)}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-2) var(--space-3);margin-top:var(--space-4)}
+.about-grid .section-head p+p{margin-top:var(--space-2)}
 .value{display:flex;gap:16px;align-items:flex-start;padding:var(--space-2) 0;border-top:1px solid var(--line)}
 .value .ic{width:40px;height:40px;border-radius:10px;background:var(--black);display:grid;place-items:center;flex:none}
 .value .ic svg{width:22px;height:22px;stroke:var(--white)}
@@ -126,7 +127,7 @@ section{position:relative}
 .gallery{background:var(--black);color:var(--white)}
 .gallery .section-head h2{color:var(--white)}
 .gallery .section-head p{color:var(--on-dark-2)}
-.gal-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:repeat(2,minmax(220px,1fr));gap:var(--space-2)}
+.gal-grid{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-auto-rows:260px;gap:var(--space-2)}
 .gal-grid figure{margin:0;position:relative;overflow:hidden;border-radius:var(--radius)}
 .gal-grid figure:first-child{grid-row:span 2}
 .gal-grid figure:nth-child(4){grid-column:span 2}
@@ -189,6 +190,43 @@ html.modal-open{overflow:hidden}
 .pfd-info .pf-cat{color:#fff;background:var(--red);padding:4px 10px;border-radius:6px;letter-spacing:.1em}
 .pfd-close{right:12px;top:12px;z-index:2;background:rgba(255,255,255,.12);color:var(--white)}
 
+/* Stats */
+.stats{padding:var(--space-5) 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:var(--radius);background:var(--white);box-shadow:0 24px 48px -36px rgba(10,10,10,.45)}
+.stat{padding:var(--space-3) var(--space-4);border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat strong{display:block;font-size:clamp(26px,2.8vw,38px);font-weight:800;color:var(--red);line-height:1.1;letter-spacing:-.01em}
+.stat span{display:block;margin-top:6px;font-size:14px;font-weight:500;color:var(--ink-2);line-height:1.45}
+
+/* Why us */
+.why{background:var(--black);color:var(--white)}
+.why .eyebrow{color:var(--white)}
+.why .section-head h2{color:var(--white)}
+.why .section-head p{color:var(--on-dark-2)}
+.why .section-head p+p{margin-top:var(--space-2)}
+.why-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:var(--space-6);align-items:center}
+.commit{list-style:none;padding:0;margin:var(--space-5) 0 0;display:grid;grid-template-columns:1fr 1fr;gap:var(--space-3)}
+.commit li{display:flex;gap:14px;align-items:flex-start}
+.commit .ic{width:44px;height:44px;border-radius:50%;background:var(--red);display:grid;place-items:center;flex:none}
+.commit .ic svg{width:22px;height:22px;stroke:var(--white)}
+.commit h3{color:var(--white);font-size:16px;margin-bottom:4px}
+.commit p{font-size:14px;color:var(--on-dark-2);line-height:1.55}
+.why-media{margin:0;position:relative;padding:0 0 18px 18px}
+.why-media::before{content:"";position:absolute;left:0;bottom:0;width:78%;height:78%;background:var(--red);border-radius:20px}
+.why-media img{position:relative;width:100%;aspect-ratio:554/600;object-fit:cover;border-radius:20px}
+
+/* Track record */
+.track{margin-top:var(--space-6)}
+.track[hidden]{display:none}
+.track-title{font-size:clamp(20px,2vw,24px);margin-bottom:var(--space-3)}
+.track-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.track-list li{background:var(--white);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:4px}
+.track-list strong{font-size:15.5px;color:var(--black);line-height:1.35}
+.tk-client{font-size:14px;color:var(--ink-2)}
+.tk-loc{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;color:var(--ink-2)}
+.tk-loc svg{width:14px;height:14px;stroke:var(--red);flex:none}
+.c-list a[href^="mailto"]{word-break:break-all}
+
 /* Contact */
 .contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:var(--space-5);align-items:stretch}
 .contact-card{background:var(--black);color:var(--white);border-radius:20px;padding:var(--space-5);position:relative;overflow:hidden}
@@ -248,6 +286,10 @@ body.switching [data-i18n]{opacity:0}
 @media (max-width:1024px){
   .svc-grid{grid-template-columns:repeat(2,1fr)}
   .pf-grid{grid-template-columns:repeat(2,1fr)}
+  .track-list{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat:nth-child(3){border-left:0}
+  .stat:nth-child(n+3){border-top:1px solid var(--line)}
   .menu{gap:var(--space-3)}
   .nav-cta .label{display:none}
   .nav-cta{padding:10px 12px}
@@ -261,11 +303,13 @@ body.switching [data-i18n]{opacity:0}
   .nav-cta{display:none}
   .hero{padding-top:calc(72px + var(--space-5))}
   .hero::before,.hero::after{display:none}
-  .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+  .hero-grid,.about-grid,.contact-grid,.why-grid{grid-template-columns:1fr}
+  .why-media{max-width:520px}
   .hero-media .frame{aspect-ratio:4/3}
   .badge-float{position:relative;left:auto;bottom:auto;margin:-36px 16px 0;max-width:none}
   .contact-card::after{width:110px;height:110px;right:-55px;top:-55px}
-  .gal-grid{grid-template-columns:1fr 1fr;grid-template-rows:none}
+  .gal-grid{grid-template-columns:1fr 1fr;grid-auto-rows:auto}
+  .gal-grid figure:nth-child(7){grid-column:span 2}
   .gal-grid figure{aspect-ratio:4/3}
   .gal-grid figure:first-child{grid-row:auto;grid-column:span 2;aspect-ratio:16/10}
   .gal-grid figure:nth-child(4){grid-column:span 2}
@@ -284,9 +328,12 @@ body.switching [data-i18n]{opacity:0}
   .about-media figure:first-child{grid-row:auto}
   .gal-grid{grid-template-columns:1fr}
   .pf-grid{grid-template-columns:1fr}
+  .track-list,.values,.commit{grid-template-columns:1fr}
+  .stat{padding:var(--space-2) var(--space-3)}
+  .stat strong{font-size:22px}
   .pf-dialog{width:100%;max-height:100dvh;height:100dvh;border-radius:0}
   .pfd{max-height:100dvh}
-  .gal-grid figure,.gal-grid figure:first-child,.gal-grid figure:nth-child(4){grid-column:auto;aspect-ratio:4/3}
+  .gal-grid figure,.gal-grid figure:first-child,.gal-grid figure:nth-child(4),.gal-grid figure:nth-child(7){grid-column:auto;aspect-ratio:4/3}
   .contact-card{padding:var(--space-4)}
   .c-list a.phone{font-size:20px}
 }
@@ -330,7 +377,7 @@ body.switching [data-i18n]{opacity:0}
       <div>
         <span class="eyebrow reveal" data-i18n="hero.eyebrow">Solusi Geoteknik Terpercaya</span>
         <h1 class="reveal" style="--d:.08s" data-i18n-html="hero.title">Penyelidikan tanah yang <em>akurat</em> untuk pembangunan yang aman.</h1>
-        <p class="lead reveal" style="--d:.16s" data-i18n="hero.lead">Kami menyediakan layanan penyelidikan tanah dan konsultasi geoteknik untuk mendukung perencanaan dan pembangunan yang aman, efisien, dan berkualitas.</p>
+        <p class="lead reveal" style="--d:.16s" data-i18n="hero.lead">Mitra terpercaya dalam menyediakan layanan investigasi tanah, pengujian geoteknik, survei, dan konsultasi teknik untuk mendukung pembangunan yang aman, efisien, dan berkelanjutan.</p>
         <div class="hero-ctas reveal" style="--d:.24s">
           <a class="btn btn-primary wa-link" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="cta.consult">Konsultasi Gratis via WhatsApp</span></a>
           <a class="btn btn-ghost" href="#layanan" data-i18n="cta.services">Lihat Layanan</a>
@@ -340,9 +387,19 @@ body.switching [data-i18n]{opacity:0}
         <div class="frame"><img src="assets/img/hero-sondir-sungai.jpg" data-img="hero" alt="Tim CV. Banua Prima Geoteknik melakukan pengeboran tanah di atas rakit di tepi sungai" data-i18n-alt="hero.imgAlt" width="978" height="1400" fetchpriority="high"></div>
         <div class="badge-float">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
-          <div><strong data-i18n="hero.badgeT">Integritas &amp; Profesional</strong><span data-i18n="hero.badgeS">Kepuasan klien adalah prioritas kami.</span></div>
+          <div><strong data-i18n="hero.badgeT">Profesional · Akurat · Tepat Waktu</strong><span data-i18n="hero.badgeS">Data akurat, fondasi kuat, konstruksi selamat.</span></div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" aria-label="Angka perusahaan" data-i18n-aria="stat.aria">
+    <div class="container stats-grid">
+      <div class="stat reveal"><strong data-i18n="stat.1.n">50+</strong><span data-i18n="stat.1.l">Proyek selesai</span></div>
+      <div class="stat reveal" style="--d:.08s"><strong data-i18n="stat.2.n">100%</strong><span data-i18n="stat.2.l">Komitmen kualitas</span></div>
+      <div class="stat reveal" style="--d:.16s"><strong data-i18n="stat.3.n">Kalimantan</strong><span data-i18n="stat.3.l">Jangkauan layanan di seluruh Kalimantan</span></div>
+      <div class="stat reveal" style="--d:.24s"><strong data-i18n="stat.4.n">Akurat</strong><span data-i18n="stat.4.l">Data akurat, hasil terpercaya</span></div>
     </div>
   </section>
 
@@ -351,29 +408,39 @@ body.switching [data-i18n]{opacity:0}
     <div class="container">
       <div class="section-head center reveal">
         <span class="eyebrow" data-i18n="svc.eyebrow">Layanan Kami</span>
-        <h2 data-i18n="svc.title">Layanan geoteknik lengkap, dari lapangan hingga rekomendasi.</h2>
-        <p data-i18n="svc.lead">Data tanah yang tepat adalah fondasi setiap keputusan desain dan konstruksi.</p>
+        <h2 data-i18n="svc.title">Layanan geoteknik lengkap, dari lapangan hingga laboratorium.</h2>
+        <p data-i18n="svc.lead">Mulai dari penyelidikan awal, uji lapangan, pengambilan sampel, pengujian laboratorium, hingga laporan akhir sebagai acuan desain fondasi.</p>
       </div>
       <div class="svc-grid">
-        <article class="svc reveal" style="--d:0s">
-          <div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 4v30"/><path d="M20 34h8l-4 8z"/><path d="M16 10h16M18 10v6h12v-6"/><path d="M30 13h6v4"/><path d="M8 44h32"/><path d="M14 40h20"/></svg></div>
-          <h3 data-i18n="svc.s1.t">Sondir</h3>
-          <p data-i18n="svc.s1.d">Uji penetrasi konus (CPT) untuk mengetahui daya dukung dan kedalaman lapisan tanah keras.</p>
-        </article>
-        <article class="svc reveal" style="--d:.08s">
-          <div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 4L12 44M24 4l12 40M24 4v40"/><path d="M16.5 28h15M19 20h10"/><path d="M8 44h32"/></svg></div>
-          <h3 data-i18n="svc.s2.t">Boring</h3>
-          <p data-i18n="svc.s2.d">Pengeboran tanah dalam dan uji SPT untuk pengambilan sampel serta profil stratigrafi.</p>
-        </article>
-        <article class="svc reveal" style="--d:.16s">
+        <article class="svc reveal" style="--d:0.00s">
           <div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 24c5-3 9-3 14 0s9 3 14 0 9-3 12-1"/><path d="M4 34c5-3 9-3 14 0s9 3 14 0 9-3 12-1"/><path d="M4 44h40"/><path d="M33 4h6v12a3 3 0 0 1-6 0z"/><path d="M33 9h6"/><path d="M14 6l6 14M20 6l-6 14"/></svg></div>
-          <h3 data-i18n="svc.s3.t">Soil Investigation</h3>
-          <p data-i18n="svc.s3.d">Penyelidikan tanah terpadu: uji lapangan dan laboratorium untuk parameter teknis tanah.</p>
+          <h3 data-i18n="svc.s1.t">Soil Investigation</h3>
+          <p data-i18n="svc.s1.d">Analisis komprehensif daya dukung tanah (bearing capacity), stabilitas lereng, dan rekomendasi teknis desain fondasi yang paling aman dan ekonomis.</p>
         </article>
-        <article class="svc reveal" style="--d:.24s">
+        <article class="svc reveal" style="--d:0.08s">
+          <div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 4L12 44M24 4l12 40M24 4v40"/><path d="M16.5 28h15M19 20h10"/><path d="M8 44h32"/></svg></div>
+          <h3 data-i18n="svc.s2.t">Borehole (Deep Boring)</h3>
+          <p data-i18n="svc.s2.d">Pengeboran inti (core drilling) menembus lapisan batuan untuk mengidentifikasi stratigrafi tanah secara vertikal, dilengkapi uji SPT per interval terukur.</p>
+        </article>
+        <article class="svc reveal" style="--d:0.16s">
+          <div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 4v30"/><path d="M20 34h8l-4 8z"/><path d="M16 10h16M18 10v6h12v-6"/><path d="M30 13h6v4"/><path d="M8 44h32"/><path d="M14 40h20"/></svg></div>
+          <h3 data-i18n="svc.s3.t">Sondir / CPT</h3>
+          <p data-i18n="svc.s3.d">Uji penetrasi statis berakurasi tinggi dengan mesin sondir mekanis dan hidrolik untuk memetakan kedalaman lapisan tanah keras pendukung fondasi.</p>
+        </article>
+        <article class="svc reveal" style="--d:0.00s">
+          <div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8h24"/><path d="M24 8v26"/><path d="M19 34h10l-5 9z"/><path d="M20 18h8M20 25h8"/><path d="M6 44h36"/></svg></div>
+          <h3 data-i18n="svc.s4.t">Handbore (Bor Tangan)</h3>
+          <p data-i18n="svc.s4.d">Investigasi tanah dangkal secara manual untuk mengambil sampel tanah asli (UDS), jenis lapisan, dan muka air tanah — andal di area dengan ruang kerja terbatas.</p>
+        </article>
+        <article class="svc reveal" style="--d:0.08s">
+          <div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 4h12"/><path d="M20 4v14L9.4 39.6A3 3 0 0 0 12.1 44h23.8a3 3 0 0 0 2.7-4.4L28 18V4"/><path d="M13 32h22"/><circle cx="21" cy="38" r="1.5"/><circle cx="27" cy="36" r="1"/></svg></div>
+          <h3 data-i18n="svc.s5.t">Pengujian Laboratorium Tanah</h3>
+          <p data-i18n="svc.s5.d">Pengujian sampel tanah di laboratorium untuk mendapatkan sifat fisik dan parameter teknis tanah sebagai dasar analisis fondasi.</p>
+        </article>
+        <article class="svc reveal" style="--d:0.16s">
           <div class="ic"><svg viewBox="0 0 48 48" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="12" r="6"/><path d="M6 40V30c6-2 12-2 18 2 6-4 12-4 18-2v10c-6-2-12-2-18 2-6-4-12-4-18-2z"/><path d="M24 32v10"/></svg></div>
-          <h3 data-i18n="svc.s4.t">Konsultan Geoteknik</h3>
-          <p data-i18n="svc.s4.d">Analisis dan rekomendasi pondasi, stabilitas lereng, serta perbaikan tanah oleh tenaga ahli.</p>
+          <h3 data-i18n="svc.s6.t">Konsultasi Geoteknik</h3>
+          <p data-i18n="svc.s6.d">Kajian dan rekomendasi teknis oleh tim engineer geoteknik berpengalaman untuk meminimalkan risiko ketidakpastian dalam proyek konstruksi.</p>
         </article>
       </div>
     </div>
@@ -390,24 +457,50 @@ body.switching [data-i18n]{opacity:0}
       <div>
         <div class="section-head reveal" style="margin-bottom:0">
           <span class="eyebrow" data-i18n="about.eyebrow">Tentang Kami</span>
-          <h2 data-i18n="about.title">Mitra geoteknik dari Banjarbaru, Kalimantan Selatan.</h2>
-          <p data-i18n="about.lead">CV. Banua Prima Geoteknik menyediakan layanan penyelidikan tanah dan konsultasi geoteknik untuk mendukung perencanaan dan pembangunan yang aman, efisien, dan berkualitas — di darat, rawa, maupun perairan.</p>
+          <h2 data-i18n="about.title">Data akurat, fondasi kuat, konstruksi selamat.</h2>
+          <p data-i18n="about.lead">CV. Banua Prima Geoteknik adalah perusahaan spesialis di bidang Jasa Investigasi Tanah (Soil Investigation) dan Rekayasa Geoteknik. Kami adalah mitra strategis yang menyediakan data parameter bawah permukaan tanah secara akurat, objektif, dan komprehensif untuk mendukung perencanaan teknis dan meminimalkan risiko ketidakpastian dalam proyek konstruksi.</p>
+          <p data-i18n="about.lead2">Keberhasilan infrastruktur sipil maupun komersial berawal dari pemahaman mendalam terhadap karakteristik tanah tempatnya berpijak. Karena itu kami memadukan tim engineer geoteknik berpengalaman dengan instrumentasi uji lapangan modern untuk menghasilkan analisis teknis yang tajam, solutif, dan efisien secara biaya.</p>
         </div>
         <div class="values">
-          <div class="value reveal" style="--d:.05s">
-            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3z"/></svg></div>
-            <div><h3 data-i18n="about.v1.t">Integritas</h3><p data-i18n="about.v1.d">Data lapangan dilaporkan apa adanya, jujur, dan dapat dipertanggungjawabkan.</p></div>
+          <div class="value reveal" style="--d:0.05s">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg></div>
+            <div><h3 data-i18n="about.v1.t">Profesional</h3><p data-i18n="about.v1.d">Tenaga ahli berpengalaman.</p></div>
           </div>
-          <div class="value reveal" style="--d:.12s">
-            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
-            <div><h3 data-i18n="about.v2.t">Profesional</h3><p data-i18n="about.v2.d">Tim berpengalaman dengan peralatan lapangan yang terawat dan prosedur standar.</p></div>
+          <div class="value reveal" style="--d:0.12s">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></div>
+            <div><h3 data-i18n="about.v2.t">Akurat</h3><p data-i18n="about.v2.d">Hasil data akurat dan dapat dipertanggungjawabkan.</p></div>
           </div>
-          <div class="value reveal" style="--d:.19s">
+          <div class="value reveal" style="--d:0.19s">
+            <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
+            <div><h3 data-i18n="about.v3.t">Aman</h3><p data-i18n="about.v3.d">Mengutamakan keselamatan dan kesehatan kerja.</p></div>
+          </div>
+          <div class="value reveal" style="--d:0.26s">
             <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg></div>
-            <div><h3 data-i18n="about.v3.t">Kepuasan Klien</h3><p data-i18n="about.v3.d">Kepuasan klien adalah prioritas kami dalam setiap pekerjaan.</p></div>
+            <div><h3 data-i18n="about.v4.t">Terpercaya</h3><p data-i18n="about.v4.d">Mitra terpercaya untuk setiap proyek Anda.</p></div>
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section why" id="mengapa">
+    <div class="container why-grid">
+      <div>
+        <div class="section-head reveal" style="margin-bottom:0">
+          <span class="eyebrow" data-i18n="why.eyebrow">Mengapa Memilih Kami</span>
+          <h2 data-i18n="why.title">Bukan sekadar penyedia jasa uji tanah biasa.</h2>
+          <p data-i18n="why.p1">Di industri konstruksi yang dinamis, ketepatan data awal adalah penentu keselamatan seluruh struktur bangunan dan efisiensi investasi Anda. Kami adalah mitra strategis yang mengeliminasi spekulasi bawah tanah secara total.</p>
+          <p data-i18n="why.p2">Kami menggabungkan kekuatan armada mekanis yang tangguh dengan ketajaman analisis keteknikan untuk memastikan proyek Anda berdiri di atas fondasi yang paling aman dan efisien.</p>
+        </div>
+        <ul class="commit">
+        <li class="reveal" style="--d:0.05s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span><div><h3 data-i18n="why.c1.t">Armada mekanis tangguh</h3><p data-i18n="why.c1.d">Mesin sondir mekanis & hidrolik serta bor inti untuk darat, rawa, dan perairan.</p></div></li>
+        <li class="reveal" style="--d:0.10s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><div><h3 data-i18n="why.c2.t">Analisis keteknikan tajam</h3><p data-i18n="why.c2.d">Engineer geoteknik berpengalaman dengan rekomendasi yang solutif.</p></div></li>
+        <li class="reveal" style="--d:0.15s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6l8-3z"/></svg></span><div><h3 data-i18n="why.c3.t">Aman & ekonomis</h3><p data-i18n="why.c3.d">Rekomendasi desain fondasi yang paling aman dan efisien biaya.</p></div></li>
+        <li class="reveal" style="--d:0.20s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5"/><path d="M9 2h6"/></svg></span><div><h3 data-i18n="why.c4.t">Tepat waktu</h3><p data-i18n="why.c4.d">Data geoteknik akurat dan tepat waktu untuk keberhasilan proyek.</p></div></li>
+        </ul>
+      </div>
+      <figure class="why-media reveal" style="--d:.1s"><img src="assets/img/mengapa-kami.jpg" data-img="why" alt="Tim lapangan dengan mesin sondir dan papan titik soil investigation di Kab. Tanah Bumbu" data-i18n-alt="why.imgAlt" loading="lazy" width="554" height="600"></figure>
     </div>
   </section>
 
@@ -415,11 +508,15 @@ body.switching [data-i18n]{opacity:0}
   <section class="section portfolio" id="portofolio" hidden>
     <div class="container">
       <div class="section-head reveal">
-        <span class="eyebrow" data-i18n="pf.eyebrow">Portofolio</span>
+        <span class="eyebrow" data-i18n="pf.eyebrow">Portofolio & Rekam Jejak</span>
         <h2 data-i18n="pf.title">Proyek yang telah kami selesaikan.</h2>
-        <p data-i18n="pf.lead">Sebagian pekerjaan penyelidikan tanah yang telah kami tuntaskan. Klik proyek untuk melihat foto-fotonya.</p>
+        <p data-i18n="pf.lead">Penyelidikan tanah yang telah kami tuntaskan di Kalimantan Selatan dan Kalimantan Tengah. Klik proyek untuk melihat foto-fotonya.</p>
       </div>
       <div class="pf-grid" id="pfGrid"></div>
+      <div class="track" id="pfTrack" hidden>
+        <h3 class="track-title" data-i18n="pf.track">Proyek lain yang telah ditangani</h3>
+        <ul class="track-list" id="pfTrackList"></ul>
+      </div>
     </div>
   </section>
 
@@ -429,13 +526,16 @@ body.switching [data-i18n]{opacity:0}
       <div class="section-head reveal">
         <span class="eyebrow" data-i18n="gal.eyebrow">Dokumentasi Proyek</span>
         <h2 data-i18n="gal.title">Bekerja di berbagai kondisi lapangan.</h2>
-        <p data-i18n="gal.lead">Dari tepi sungai hingga lahan perkebunan, tim kami siap turun ke lokasi Anda.</p>
+        <p data-i18n="gal.lead">Dari perairan, rawa, hingga kawasan perkotaan, tim kami siap turun ke lokasi Anda.</p>
       </div>
       <div class="gal-grid">
         <figure class="reveal"><img src="assets/img/hero-sondir-sungai.jpg" data-img="hero" alt="" loading="lazy" width="978" height="1400"><figcaption data-i18n="gal.c1">Pengeboran di perairan sungai</figcaption></figure>
         <figure class="reveal" style="--d:.08s"><img src="assets/img/proyek-1.jpg" data-img="project1" alt="" loading="lazy" width="871" height="615"><figcaption data-i18n="gal.c2">Pengeboran tanah (boring)</figcaption></figure>
         <figure class="reveal" style="--d:.16s"><img src="assets/img/proyek-2.jpg" data-img="project2" alt="" loading="lazy" width="871" height="605"><figcaption data-i18n="gal.c3">Uji lapangan di area perkebunan</figcaption></figure>
         <figure class="reveal" style="--d:.24s"><img src="assets/img/proyek-3.jpg" data-img="project3" alt="" loading="lazy" width="871" height="550"><figcaption data-i18n="gal.c4">Uji sondir di lahan terbuka</figcaption></figure>
+        <figure class="reveal"><img src="assets/img/proyek-4.jpg" data-img="project4" alt="" loading="lazy" width="830" height="740"><figcaption data-i18n="gal.c5">Pengeboran inti (borehole) BH-2</figcaption></figure>
+        <figure class="reveal" style="--d:.08s"><img src="assets/img/proyek-5.jpg" data-img="project5" alt="" loading="lazy" width="465" height="454"><figcaption data-i18n="gal.c6">Uji sondir mekanis</figcaption></figure>
+        <figure class="reveal" style="--d:.16s"><img src="assets/img/proyek-6.jpg" data-img="project6" alt="" loading="lazy" width="458" height="454"><figcaption data-i18n="gal.c7">Tim sondir di lapangan</figcaption></figure>
       </div>
     </div>
   </section>
@@ -450,6 +550,8 @@ body.switching [data-i18n]{opacity:0}
         <ul class="c-list">
           <li><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div>
             <div><small data-i18n="contact.phone">Telepon / WhatsApp</small><a class="phone wa-link" href="#" target="_blank" rel="noopener" data-contact="phone_display">0823-5024-8531</a></div></li>
+          <li><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></div>
+            <div><small data-i18n="contact.email">Email</small><a href="mailto:banuaprimageoteknik@gmail.com" data-contact="email">banuaprimageoteknik@gmail.com</a></div></li>
           <li><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
             <div><small data-i18n="contact.addr">Alamat Kantor</small><span data-contact="address">Jl. Sukamara, Gang Sukamara XIX, Kelurahan Landasan Ulin Utara, Kecamatan Liang Anggang, Kota Banjarbaru, Kalimantan Selatan</span></div></li>
         </ul>
@@ -475,15 +577,15 @@ body.switching [data-i18n]{opacity:0}
     <div class="f-grid">
       <div>
         <img src="assets/img/logo-putih.png" data-img="logo_white" alt="CV. Banua Prima Geoteknik" width="700" height="221" loading="lazy">
-        <p data-i18n="footer.about">Layanan penyelidikan tanah dan konsultasi geoteknik untuk pembangunan yang aman, efisien, dan berkualitas.</p>
+        <p data-i18n="footer.about">Jasa investigasi tanah (soil investigation) dan rekayasa geoteknik — data akurat, fondasi kuat, konstruksi selamat.</p>
       </div>
       <div>
         <h3 data-i18n="footer.services">Layanan</h3>
-        <ul><li><a href="#layanan" data-i18n="svc.s1.t">Sondir</a></li><li><a href="#layanan" data-i18n="svc.s2.t">Boring</a></li><li><a href="#layanan" data-i18n="svc.s3.t">Soil Investigation</a></li><li><a href="#layanan" data-i18n="svc.s4.t">Konsultan Geoteknik</a></li></ul>
+        <ul><li><a href="#layanan" data-i18n="svc.s1.t">Soil Investigation</a></li><li><a href="#layanan" data-i18n="svc.s2.t">Borehole (Deep Boring)</a></li><li><a href="#layanan" data-i18n="svc.s3.t">Sondir / CPT</a></li><li><a href="#layanan" data-i18n="svc.s4.t">Handbore (Bor Tangan)</a></li><li><a href="#layanan" data-i18n="svc.s5.t">Pengujian Laboratorium Tanah</a></li><li><a href="#layanan" data-i18n="svc.s6.t">Konsultasi Geoteknik</a></li></ul>
       </div>
       <div>
         <h3 data-i18n="nav.contact">Kontak</h3>
-        <ul><li><a class="wa-link" href="#" target="_blank" rel="noopener" data-contact="phone_display">0823-5024-8531</a></li><li data-contact="city">Banjarbaru, Kalimantan Selatan</li></ul>
+        <ul><li><a class="wa-link" href="#" target="_blank" rel="noopener" data-contact="phone_display">0823-5024-8531</a></li><li><a href="mailto:banuaprimageoteknik@gmail.com" data-contact="email">banuaprimageoteknik@gmail.com</a></li><li data-contact="city">Banjarbaru, Kalimantan Selatan</li></ul>
       </div>
     </div>
     <div class="f-bottom">© <span id="yr"></span> CV. Banua Prima Geoteknik. <span data-i18n="footer.rights">Hak cipta dilindungi.</span></div>
@@ -520,62 +622,130 @@ body.switching [data-i18n]{opacity:0}
   var T={
     id:{
       'skip':'Lewati ke konten',
-      'nav.portfolio':"Portofolio",'pf.eyebrow':"Portofolio",'pf.title':"Proyek yang telah kami selesaikan.",'pf.lead':"Sebagian pekerjaan penyelidikan tanah yang telah kami tuntaskan. Klik proyek untuk melihat foto-fotonya.",'pf.photos':"foto",'pf.view':"Lihat foto proyek",'pf.location':"Lokasi",'pf.year':"Tahun",'pf.client':"Klien",'pf.cta':"Konsultasi proyek serupa",'pf.prev':"Foto sebelumnya",'pf.next':"Foto berikutnya",'pf.close':"Tutup",
+      'nav.portfolio':"Portofolio",'pf.eyebrow':"Portofolio & Rekam Jejak",'pf.title':"Proyek yang telah kami selesaikan.",'pf.lead':"Penyelidikan tanah yang telah kami tuntaskan di Kalimantan Selatan dan Kalimantan Tengah. Klik proyek untuk melihat foto-fotonya.",'pf.photos':"foto",'pf.view':"Lihat foto proyek",'pf.location':"Lokasi",'pf.year':"Tahun",'pf.client':"Klien",'pf.cta':"Konsultasi proyek serupa",'pf.prev':"Foto sebelumnya",'pf.next':"Foto berikutnya",'pf.close':"Tutup",
       'nav.home':'Beranda','nav.services':'Layanan','nav.about':'Tentang Kami','nav.projects':'Proyek','nav.contact':'Kontak',
       'cta.wa':'Hubungi via WhatsApp','cta.consult':'Konsultasi Gratis via WhatsApp','cta.services':'Lihat Layanan','cta.chat':'Chat WhatsApp Sekarang','cta.quote':'Minta Penawaran',
       'hero.eyebrow':'Solusi Geoteknik Terpercaya',
       'hero.title':'Penyelidikan tanah yang <em>akurat</em> untuk pembangunan yang aman.',
-      'hero.lead':'Kami menyediakan layanan penyelidikan tanah dan konsultasi geoteknik untuk mendukung perencanaan dan pembangunan yang aman, efisien, dan berkualitas.',
+      'hero.lead':"Mitra terpercaya dalam menyediakan layanan investigasi tanah, pengujian geoteknik, survei, dan konsultasi teknik untuk mendukung pembangunan yang aman, efisien, dan berkelanjutan.",
       'hero.imgAlt':'Tim CV. Banua Prima Geoteknik melakukan pengeboran tanah di atas rakit di tepi sungai',
-      'hero.badgeT':'Integritas & Profesional','hero.badgeS':'Kepuasan klien adalah prioritas kami.',
-      'svc.eyebrow':'Layanan Kami','svc.title':'Layanan geoteknik lengkap, dari lapangan hingga rekomendasi.','svc.lead':'Data tanah yang tepat adalah fondasi setiap keputusan desain dan konstruksi.',
-      'svc.s1.t':'Sondir','svc.s1.d':'Uji penetrasi konus (CPT) untuk mengetahui daya dukung dan kedalaman lapisan tanah keras.',
-      'svc.s2.t':'Boring','svc.s2.d':'Pengeboran tanah dalam dan uji SPT untuk pengambilan sampel serta profil stratigrafi.',
-      'svc.s3.t':'Soil Investigation','svc.s3.d':'Penyelidikan tanah terpadu: uji lapangan dan laboratorium untuk parameter teknis tanah.',
-      'svc.s4.t':'Konsultan Geoteknik','svc.s4.d':'Analisis dan rekomendasi pondasi, stabilitas lereng, serta perbaikan tanah oleh tenaga ahli.',
-      'about.eyebrow':'Tentang Kami','about.title':'Mitra geoteknik dari Banjarbaru, Kalimantan Selatan.',
-      'about.lead':'CV. Banua Prima Geoteknik menyediakan layanan penyelidikan tanah dan konsultasi geoteknik untuk mendukung perencanaan dan pembangunan yang aman, efisien, dan berkualitas — di darat, rawa, maupun perairan.',
+      'hero.badgeT':"Profesional · Akurat · Tepat Waktu",'hero.badgeS':"Data akurat, fondasi kuat, konstruksi selamat.",
+      'svc.eyebrow':'Layanan Kami','svc.title':"Layanan geoteknik lengkap, dari lapangan hingga laboratorium.",'svc.lead':"Mulai dari penyelidikan awal, uji lapangan, pengambilan sampel, pengujian laboratorium, hingga laporan akhir sebagai acuan desain fondasi.",
+      'svc.s1.t':"Soil Investigation",'svc.s1.d':"Analisis komprehensif daya dukung tanah (bearing capacity), stabilitas lereng, dan rekomendasi teknis desain fondasi yang paling aman dan ekonomis.",
+      'svc.s2.t':"Borehole (Deep Boring)",'svc.s2.d':"Pengeboran inti (core drilling) menembus lapisan batuan untuk mengidentifikasi stratigrafi tanah secara vertikal, dilengkapi uji SPT per interval terukur.",
+      'svc.s3.t':"Sondir / CPT",'svc.s3.d':"Uji penetrasi statis berakurasi tinggi dengan mesin sondir mekanis dan hidrolik untuk memetakan kedalaman lapisan tanah keras pendukung fondasi.",
+      'svc.s4.t':"Handbore (Bor Tangan)",'svc.s4.d':"Investigasi tanah dangkal secara manual untuk mengambil sampel tanah asli (UDS), jenis lapisan, dan muka air tanah — andal di area dengan ruang kerja terbatas.",
+      'about.eyebrow':'Tentang Kami','about.title':"Data akurat, fondasi kuat, konstruksi selamat.",
+      'about.lead':"CV. Banua Prima Geoteknik adalah perusahaan spesialis di bidang Jasa Investigasi Tanah (Soil Investigation) dan Rekayasa Geoteknik. Kami adalah mitra strategis yang menyediakan data parameter bawah permukaan tanah secara akurat, objektif, dan komprehensif untuk mendukung perencanaan teknis dan meminimalkan risiko ketidakpastian dalam proyek konstruksi.",
       'about.img1':'Petugas lapangan memegang papan informasi pengujian tanah di area perkebunan','about.img2':'Tim dengan alat bor tanah dan papan keterangan proyek','about.img3':'Tim melakukan uji sondir di lahan terbuka',
-      'about.v1.t':'Integritas','about.v1.d':'Data lapangan dilaporkan apa adanya, jujur, dan dapat dipertanggungjawabkan.',
-      'about.v2.t':'Profesional','about.v2.d':'Tim berpengalaman dengan peralatan lapangan yang terawat dan prosedur standar.',
-      'about.v3.t':'Kepuasan Klien','about.v3.d':'Kepuasan klien adalah prioritas kami dalam setiap pekerjaan.',
-      'gal.eyebrow':'Dokumentasi Proyek','gal.title':'Bekerja di berbagai kondisi lapangan.','gal.lead':'Dari tepi sungai hingga lahan perkebunan, tim kami siap turun ke lokasi Anda.',
+      'about.v1.t':"Profesional",'about.v1.d':"Tenaga ahli berpengalaman.",
+      'about.v2.t':"Akurat",'about.v2.d':"Hasil data akurat dan dapat dipertanggungjawabkan.",
+      'about.v3.t':"Aman",'about.v3.d':"Mengutamakan keselamatan dan kesehatan kerja.",
+      'gal.eyebrow':'Dokumentasi Proyek','gal.title':'Bekerja di berbagai kondisi lapangan.','gal.lead':"Dari perairan, rawa, hingga kawasan perkotaan, tim kami siap turun ke lokasi Anda.",
       'gal.c1':'Pengeboran di perairan sungai','gal.c2':'Pengeboran tanah (boring)','gal.c3':'Uji lapangan di area perkebunan','gal.c4':'Uji sondir di lahan terbuka',
       'contact.eyebrow':'Hubungi Kami','contact.title':'Diskusikan kebutuhan proyek Anda.','contact.lead':'Kirim pesan via WhatsApp — kami siap membantu menentukan jenis pengujian yang tepat.',
       'contact.phone':'Telepon / WhatsApp','contact.addr':'Alamat Kantor','contact.mapTitle':'Peta lokasi kantor CV. Banua Prima Geoteknik','contact.openMap':'Buka di Google Maps',
       'band.title':'Butuh data tanah untuk proyek Anda?',
-      'footer.about':'Layanan penyelidikan tanah dan konsultasi geoteknik untuk pembangunan yang aman, efisien, dan berkualitas.','footer.services':'Layanan','footer.rights':'Hak cipta dilindungi.',
+      'footer.about':"Jasa investigasi tanah (soil investigation) dan rekayasa geoteknik — data akurat, fondasi kuat, konstruksi selamat.",'footer.services':'Layanan','footer.rights':'Hak cipta dilindungi.',
       'wa.msg':'Halo CV. Banua Prima Geoteknik, saya ingin konsultasi mengenai layanan penyelidikan tanah.',
+      'stat.aria':"Angka perusahaan",
+      'stat.1.n':"50+",
+      'stat.1.l':"Proyek selesai",
+      'stat.2.n':"100%",
+      'stat.2.l':"Komitmen kualitas",
+      'stat.3.n':"Kalimantan",
+      'stat.3.l':"Jangkauan layanan di seluruh Kalimantan",
+      'stat.4.n':"Akurat",
+      'stat.4.l':"Data akurat, hasil terpercaya",
+      'svc.s5.t':"Pengujian Laboratorium Tanah",
+      'svc.s5.d':"Pengujian sampel tanah di laboratorium untuk mendapatkan sifat fisik dan parameter teknis tanah sebagai dasar analisis fondasi.",
+      'svc.s6.t':"Konsultasi Geoteknik",
+      'svc.s6.d':"Kajian dan rekomendasi teknis oleh tim engineer geoteknik berpengalaman untuk meminimalkan risiko ketidakpastian dalam proyek konstruksi.",
+      'about.lead2':"Keberhasilan infrastruktur sipil maupun komersial berawal dari pemahaman mendalam terhadap karakteristik tanah tempatnya berpijak. Karena itu kami memadukan tim engineer geoteknik berpengalaman dengan instrumentasi uji lapangan modern untuk menghasilkan analisis teknis yang tajam, solutif, dan efisien secara biaya.",
+      'about.v4.t':"Terpercaya",
+      'about.v4.d':"Mitra terpercaya untuk setiap proyek Anda.",
+      'why.eyebrow':"Mengapa Memilih Kami",
+      'why.title':"Bukan sekadar penyedia jasa uji tanah biasa.",
+      'why.p1':"Di industri konstruksi yang dinamis, ketepatan data awal adalah penentu keselamatan seluruh struktur bangunan dan efisiensi investasi Anda. Kami adalah mitra strategis yang mengeliminasi spekulasi bawah tanah secara total.",
+      'why.p2':"Kami menggabungkan kekuatan armada mekanis yang tangguh dengan ketajaman analisis keteknikan untuk memastikan proyek Anda berdiri di atas fondasi yang paling aman dan efisien.",
+      'why.c1.t':"Armada mekanis tangguh",
+      'why.c1.d':"Mesin sondir mekanis & hidrolik serta bor inti untuk darat, rawa, dan perairan.",
+      'why.c2.t':"Analisis keteknikan tajam",
+      'why.c2.d':"Engineer geoteknik berpengalaman dengan rekomendasi yang solutif.",
+      'why.c3.t':"Aman & ekonomis",
+      'why.c3.d':"Rekomendasi desain fondasi yang paling aman dan efisien biaya.",
+      'why.c4.t':"Tepat waktu",
+      'why.c4.d':"Data geoteknik akurat dan tepat waktu untuk keberhasilan proyek.",
+      'why.imgAlt':"Tim lapangan dengan mesin sondir dan papan titik soil investigation di Kab. Tanah Bumbu",
+      'pf.track':"Proyek lain yang telah ditangani",
+      'gal.c5':"Pengeboran inti (borehole) BH-2",
+      'gal.c6':"Uji sondir mekanis",
+      'gal.c7':"Tim sondir di lapangan",
+      'contact.email':"Email",
       'doc.title':'CV. Banua Prima Geoteknik — Solusi Geoteknik Terpercaya'
     },
     en:{
       'skip':'Skip to content',
-      'nav.portfolio':"Portfolio",'pf.eyebrow':"Portfolio",'pf.title':"Projects we have completed.",'pf.lead':"A selection of soil investigation work we have delivered. Click a project to see its photos.",'pf.photos':"photos",'pf.view':"View project photos",'pf.location':"Location",'pf.year':"Year",'pf.client':"Client",'pf.cta':"Discuss a similar project",'pf.prev':"Previous photo",'pf.next':"Next photo",'pf.close':"Close",
+      'nav.portfolio':"Portfolio",'pf.eyebrow':"Portfolio & Track Record",'pf.title':"Projects we have completed.",'pf.lead':"Soil investigations we have completed across South and Central Kalimantan. Click a project to view its photos.",'pf.photos':"photos",'pf.view':"View project photos",'pf.location':"Location",'pf.year':"Year",'pf.client':"Client",'pf.cta':"Discuss a similar project",'pf.prev':"Previous photo",'pf.next':"Next photo",'pf.close':"Close",
       'nav.home':'Home','nav.services':'Services','nav.about':'About Us','nav.projects':'Projects','nav.contact':'Contact',
       'cta.wa':'Contact via WhatsApp','cta.consult':'Free Consultation on WhatsApp','cta.services':'View Services','cta.chat':'Chat on WhatsApp','cta.quote':'Request a Quote',
       'hero.eyebrow':'Trusted Geotechnical Solutions',
       'hero.title':'<em>Accurate</em> soil investigation for safer construction.',
-      'hero.lead':'We provide soil investigation and geotechnical consulting services to support safe, efficient, and high-quality planning and construction.',
+      'hero.lead':"A trusted partner for soil investigation, geotechnical testing, surveys, and engineering consulting that support safe, efficient, and sustainable construction.",
       'hero.imgAlt':'CV. Banua Prima Geoteknik team drilling soil from a raft on a riverbank',
-      'hero.badgeT':'Integrity & Professionalism','hero.badgeS':'Client satisfaction is our priority.',
-      'svc.eyebrow':'Our Services','svc.title':'Complete geotechnical services, from field work to recommendations.','svc.lead':'Reliable soil data is the foundation of every design and construction decision.',
-      'svc.s1.t':'Cone Penetration Test','svc.s1.d':'Cone penetration testing (CPT/sondir) to determine bearing capacity and the depth of hard soil layers.',
-      'svc.s2.t':'Boring','svc.s2.d':'Deep soil drilling and SPT testing for sampling and stratigraphic profiling.',
-      'svc.s3.t':'Soil Investigation','svc.s3.d':'Integrated soil investigation: field and laboratory tests for engineering soil parameters.',
-      'svc.s4.t':'Geotechnical Consulting','svc.s4.d':'Expert analysis and recommendations for foundations, slope stability, and ground improvement.',
-      'about.eyebrow':'About Us','about.title':'Your geotechnical partner in Banjarbaru, South Kalimantan.',
-      'about.lead':'CV. Banua Prima Geoteknik provides soil investigation and geotechnical consulting services to support safe, efficient, and high-quality planning and construction — on land, swamps, and waterways.',
+      'hero.badgeT':"Professional · Accurate · On Time",'hero.badgeS':"Accurate data, strong foundations, safe construction.",
+      'svc.eyebrow':'Our Services','svc.title':"Complete geotechnical services, from the field to the laboratory.",'svc.lead':"From preliminary investigation, field testing, and sampling to laboratory testing and a final report that guides foundation design.",
+      'svc.s1.t':"Soil Investigation",'svc.s1.d':"Comprehensive bearing-capacity and slope-stability analysis, with technical recommendations for the safest, most economical foundation design.",
+      'svc.s2.t':"Borehole (Deep Boring)",'svc.s2.d':"Core drilling through rock layers to identify vertical soil stratigraphy, combined with Standard Penetration Tests (SPT) at measured intervals.",
+      'svc.s3.t':"Cone Penetration Test (CPT)",'svc.s3.d':"High-accuracy static penetration testing with mechanical and hydraulic CPT rigs to map the depth of the hard bearing layer.",
+      'svc.s4.t':"Hand Boring",'svc.s4.d':"Manual shallow investigation to take undisturbed samples (UDS) and identify soil layers and groundwater level — ideal for sites with limited working space.",
+      'about.eyebrow':'About Us','about.title':"Accurate data, strong foundations, safe construction.",
+      'about.lead':"CV. Banua Prima Geoteknik is a specialist in soil investigation and geotechnical engineering. As a strategic partner, we deliver accurate, objective, and comprehensive subsurface data that supports technical planning and minimises uncertainty in construction projects.",
       'about.img1':'Field crew holding a soil test information board on a plantation site','about.img2':'Team with a soil drilling rig and project board','about.img3':'Team performing a cone penetration test on open land',
-      'about.v1.t':'Integrity','about.v1.d':'Field data reported as it is — honest and accountable.',
-      'about.v2.t':'Professional','about.v2.d':'An experienced team with well-maintained field equipment and standard procedures.',
-      'about.v3.t':'Client Satisfaction','about.v3.d':'Client satisfaction is our priority in every project.',
-      'gal.eyebrow':'Project Documentation','gal.title':'Working in all kinds of field conditions.','gal.lead':'From riverbanks to plantations, our team is ready to come to your site.',
+      'about.v1.t':"Professional",'about.v1.d':"An experienced team of experts.",
+      'about.v2.t':"Accurate",'about.v2.d':"Accurate, accountable data.",
+      'about.v3.t':"Safe",'about.v3.d':"Occupational health and safety come first.",
+      'gal.eyebrow':'Project Documentation','gal.title':'Working in all kinds of field conditions.','gal.lead':"From waterways and swamps to urban areas, our team is ready to come to your site.",
       'gal.c1':'Drilling on a river','gal.c2':'Soil boring','gal.c3':'Field testing on a plantation','gal.c4':'Cone penetration test on open land',
       'contact.eyebrow':'Contact Us','contact.title':'Let\u2019s discuss your project needs.','contact.lead':'Send us a WhatsApp message — we\u2019ll help you choose the right tests.',
       'contact.phone':'Phone / WhatsApp','contact.addr':'Office Address','contact.mapTitle':'Map of CV. Banua Prima Geoteknik office','contact.openMap':'Open in Google Maps',
       'band.title':'Need soil data for your project?',
-      'footer.about':'Soil investigation and geotechnical consulting services for safe, efficient, and high-quality construction.','footer.services':'Services','footer.rights':'All rights reserved.',
+      'footer.about':"Soil investigation and geotechnical engineering services — accurate data, strong foundations, safe construction.",'footer.services':'Services','footer.rights':'All rights reserved.',
       'wa.msg':'Hello CV. Banua Prima Geoteknik, I would like to consult about your soil investigation services.',
+      'stat.aria':"Company figures",
+      'stat.1.n':"50+",
+      'stat.1.l':"Projects completed",
+      'stat.2.n':"100%",
+      'stat.2.l':"Commitment to quality",
+      'stat.3.n':"Kalimantan",
+      'stat.3.l':"Service coverage across Kalimantan",
+      'stat.4.n':"Accurate",
+      'stat.4.l':"Accurate data, reliable results",
+      'svc.s5.t':"Laboratory Soil Testing",
+      'svc.s5.d':"Laboratory testing of soil samples to obtain physical properties and engineering parameters for foundation analysis.",
+      'svc.s6.t':"Geotechnical Consulting",
+      'svc.s6.d':"Technical studies and recommendations by experienced geotechnical engineers to minimise uncertainty in construction projects.",
+      'about.lead2':"Every successful civil or commercial structure starts with a deep understanding of the ground beneath it. That is why we combine experienced geotechnical engineers with modern field-testing instruments to deliver sharp, practical, and cost-efficient technical analysis.",
+      'about.v4.t':"Trusted",
+      'about.v4.d':"A trusted partner for every project.",
+      'why.eyebrow':"Why Choose Us",
+      'why.title':"More than just a soil testing provider.",
+      'why.p1':"In a dynamic construction industry, accurate early data determines the safety of the whole structure and the efficiency of your investment. We are a strategic partner that removes subsurface guesswork entirely.",
+      'why.p2':"We combine a robust mechanical fleet with sharp engineering analysis to make sure your project stands on the safest, most efficient foundation.",
+      'why.c1.t':"Robust mechanical fleet",
+      'why.c1.d':"Mechanical & hydraulic CPT rigs and core drills for land, swamps, and water.",
+      'why.c2.t':"Sharp engineering analysis",
+      'why.c2.d':"Experienced geotechnical engineers with practical recommendations.",
+      'why.c3.t':"Safe & economical",
+      'why.c3.d':"Foundation design recommendations that are safe and cost-efficient.",
+      'why.c4.t':"On time",
+      'why.c4.d':"Accurate, on-time geotechnical data for project success.",
+      'why.imgAlt':"Field team with a CPT rig and soil investigation point board in Tanah Bumbu Regency",
+      'pf.track':"Other projects we have handled",
+      'gal.c5':"Core drilling at borehole BH-2",
+      'gal.c6':"Mechanical cone penetration test",
+      'gal.c7':"CPT crew on site",
+      'contact.email':"Email",
       'doc.title':'CV. Banua Prima Geoteknik — Trusted Geotechnical Solutions'
     }
   };
@@ -607,7 +777,7 @@ body.switching [data-i18n]{opacity:0}
     var im=C.images||{},ct=C.contact||{};
     document.querySelectorAll('[data-img]').forEach(function(el){var v=im[el.getAttribute('data-img')];if(v&&el.getAttribute('src')!==v)el.setAttribute('src',v);});
     if(im.favicon)document.getElementById('fav').href=im.favicon;
-    document.querySelectorAll('[data-contact]').forEach(function(el){var v=ct[el.getAttribute('data-contact')];if(v)el.textContent=v;});
+    document.querySelectorAll('[data-contact]').forEach(function(el){var k=el.getAttribute('data-contact'),v=ct[k];if(v){el.textContent=v;if(k==='email')el.href='mailto:'+v;}});
     if(ct.map_query){var q=encodeURIComponent(ct.map_query);var m=document.getElementById('map');var u='https://www.google.com/maps?q='+q+'&z=15&output=embed';if(m.getAttribute('src')!==u)m.setAttribute('src',u);document.getElementById('maplink').href='https://www.google.com/maps/search/?api=1&query='+q;}
   }
 
@@ -621,11 +791,19 @@ body.switching [data-i18n]{opacity:0}
   function L(o,l){return !o?'':typeof o==='string'?o:(o[l]||o.id||'');}
   var pfSeen=false,pfCur=null,dlg=document.getElementById('pfDialog');
   function pfList(){return (C.portfolio||[]).filter(function(p){return p&&p.photos&&p.photos.length;});}
+  function pfTrack(){return (C.portfolio||[]).filter(function(p){return p&&(!p.photos||!p.photos.length)&&L(p.title,'id');});}
   function renderPf(lang){
-    var list=pfList(),sec=document.getElementById('portofolio');
-    sec.hidden=document.getElementById('navPf').hidden=!list.length;
-    if(!list.length)return;
-    var d=T[lang]||T.id,g=document.getElementById('pfGrid');g.innerHTML='';
+    var list=pfList(),trk=pfTrack(),sec=document.getElementById('portofolio');
+    sec.hidden=document.getElementById('navPf').hidden=!(list.length||trk.length);
+    var d=T[lang]||T.id,g=document.getElementById('pfGrid');g.innerHTML='';g.hidden=!list.length;
+    var tw=document.getElementById('pfTrack'),tl=document.getElementById('pfTrackList');tl.innerHTML='';tw.hidden=!trk.length;
+    tw.querySelector('.track-title').hidden=!list.length;
+    trk.forEach(function(p,i){
+      var li=document.createElement('li');li.className='reveal';li.style.setProperty('--d',(i%3*0.06)+'s');
+      li.innerHTML='<strong>'+esc(L(p.title,lang))+'</strong>'+(p.client?'<span class="tk-client">'+esc(p.client)+'</span>':'')+(p.location?'<span class="tk-loc">'+ICON.pin+esc(p.location)+'</span>':'');
+      tl.appendChild(li);
+      if(!pfSeen&&ro)ro.observe(li);else li.classList.add('in');
+    });
     list.forEach(function(p,i){
       var a=document.createElement('article');a.className='pf-card reveal';a.style.setProperty('--d',(i%3*0.08)+'s');
       var t=L(p.title,lang),cat=L(p.category,lang),ds=L(p.desc,lang),meta='';
@@ -707,6 +885,14 @@ body.switching [data-i18n]{opacity:0}
     document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});
   }else{document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});}
 
+  var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!rm&&'IntersectionObserver' in window){
+    var co=new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;co.unobserve(en.target);
+      var el=en.target,m=el.textContent.match(/^(\d+)(\D*)$/);if(!m)return;var n=+m[1],sf=m[2],t0=null;
+      (function f(t){t0=t0||t;var p=Math.min((t-t0)/1200,1);if(el.textContent.replace(/^\d+/,'')!==sf)return;el.textContent=Math.round(n*(1-Math.pow(1-p,3)))+sf;if(p<1)requestAnimationFrame(f);else el.textContent=n+sf;})(0);
+    });},{threshold:.6});
+    document.querySelectorAll('.stat strong').forEach(function(el){co.observe(el);});
+  }
   document.getElementById('yr').textContent=new Date().getFullYear();
 })();
 </script>

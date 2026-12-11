@@ -6,14 +6,19 @@
     "hero": "assets/img/uploads/hero-1796971704904.jpg",
     "project1": "assets/img/proyek-1.jpg",
     "project2": "assets/img/proyek-2.jpg",
-    "project3": "assets/img/proyek-3.jpg"
+    "project3": "assets/img/proyek-3.jpg",
+    "why": "assets/img/mengapa-kami.jpg",
+    "project4": "assets/img/proyek-4.jpg",
+    "project5": "assets/img/proyek-5.jpg",
+    "project6": "assets/img/proyek-6.jpg"
   },
   "contact": {
     "wa_number": "6282350248531",
     "phone_display": "0823-5024-8531",
     "address": "Jl. Sukamara, Gang Sukamara XIX, Kelurahan Landasan Ulin Utara, Kecamatan Liang Anggang, Kota Banjarbaru, Kalimantan Selatan",
     "city": "Banjarbaru, Kalimantan Selatan",
-    "map_query": "Gang Sukamara 19, Landasan Ulin Utara, Liang Anggang, Banjarbaru"
+    "map_query": "Gang Sukamara 19, Landasan Ulin Utara, Liang Anggang, Banjarbaru",
+    "email": "banuaprimageoteknik@gmail.com"
   },
   "text": {
     "id": {
@@ -30,36 +35,36 @@
       "cta.quote": "Minta Penawaran",
       "hero.eyebrow": "Solusi Geoteknik Terpercaya",
       "hero.title": "Penyelidikan Tanah yang <em>Akurat</em> Untuk Pembangunan yang Aman.",
-      "hero.lead": "Kami menyediakan layanan penyelidikan tanah dan konsultasi geoteknik untuk mendukung perencanaan dan pembangunan yang aman, efisien, dan berkualitas.",
+      "hero.lead": "Mitra terpercaya dalam menyediakan layanan investigasi tanah, pengujian geoteknik, survei, dan konsultasi teknik untuk mendukung pembangunan yang aman, efisien, dan berkelanjutan.",
       "hero.imgAlt": "Tim CV. Banua Prima Geoteknik melakukan pengeboran tanah di atas rakit di tepi sungai",
-      "hero.badgeT": "Integritas & Profesional",
-      "hero.badgeS": "Kepuasan klien adalah prioritas kami.",
+      "hero.badgeT": "Profesional · Akurat · Tepat Waktu",
+      "hero.badgeS": "Data akurat, fondasi kuat, konstruksi selamat.",
       "svc.eyebrow": "Layanan Kami",
-      "svc.title": "Layanan geoteknik lengkap, dari lapangan hingga rekomendasi.",
-      "svc.lead": "Data tanah yang tepat adalah fondasi setiap keputusan desain dan konstruksi.",
-      "svc.s1.t": "Sondir",
-      "svc.s1.d": "Uji penetrasi konus (CPT) untuk mengetahui daya dukung dan kedalaman lapisan tanah keras.",
-      "svc.s2.t": "Boring",
-      "svc.s2.d": "Pengeboran tanah dalam dan uji SPT untuk pengambilan sampel serta profil stratigrafi.",
-      "svc.s3.t": "Soil Investigation",
-      "svc.s3.d": "Penyelidikan tanah terpadu: uji lapangan dan laboratorium untuk parameter teknis tanah.",
-      "svc.s4.t": "Konsultan Geoteknik",
-      "svc.s4.d": "Analisis dan rekomendasi pondasi, stabilitas lereng, serta perbaikan tanah oleh tenaga ahli.",
+      "svc.title": "Layanan geoteknik lengkap, dari lapangan hingga laboratorium.",
+      "svc.lead": "Mulai dari penyelidikan awal, uji lapangan, pengambilan sampel, pengujian laboratorium, hingga laporan akhir sebagai acuan desain fondasi.",
+      "svc.s1.t": "Soil Investigation",
+      "svc.s1.d": "Analisis komprehensif daya dukung tanah (bearing capacity), stabilitas lereng, dan rekomendasi teknis desain fondasi yang paling aman dan ekonomis.",
+      "svc.s2.t": "Borehole (Deep Boring)",
+      "svc.s2.d": "Pengeboran inti (core drilling) menembus lapisan batuan untuk mengidentifikasi stratigrafi tanah secara vertikal, dilengkapi uji SPT per interval terukur.",
+      "svc.s3.t": "Sondir / CPT",
+      "svc.s3.d": "Uji penetrasi statis berakurasi tinggi dengan mesin sondir mekanis dan hidrolik untuk memetakan kedalaman lapisan tanah keras pendukung fondasi.",
+      "svc.s4.t": "Handbore (Bor Tangan)",
+      "svc.s4.d": "Investigasi tanah dangkal secara manual untuk mengambil sampel tanah asli (UDS), jenis lapisan, dan muka air tanah — andal di area dengan ruang kerja terbatas.",
       "about.eyebrow": "Tentang Kami",
-      "about.title": "Mitra geoteknik dari Banjarbaru, Kalimantan Selatan.",
-      "about.lead": "CV. Banua Prima Geoteknik menyediakan layanan penyelidikan tanah dan konsultasi geoteknik untuk mendukung perencanaan dan pembangunan yang aman, efisien, dan berkualitas — di darat, rawa, maupun perairan.",
+      "about.title": "Data akurat, fondasi kuat, konstruksi selamat.",
+      "about.lead": "CV. Banua Prima Geoteknik adalah perusahaan spesialis di bidang Jasa Investigasi Tanah (Soil Investigation) dan Rekayasa Geoteknik. Kami adalah mitra strategis yang menyediakan data parameter bawah permukaan tanah secara akurat, objektif, dan komprehensif untuk mendukung perencanaan teknis dan meminimalkan risiko ketidakpastian dalam proyek konstruksi.",
       "about.img1": "Petugas lapangan memegang papan informasi pengujian tanah di area perkebunan",
       "about.img2": "Tim dengan alat bor tanah dan papan keterangan proyek",
       "about.img3": "Tim melakukan uji sondir di lahan terbuka",
-      "about.v1.t": "Integritas",
-      "about.v1.d": "Data lapangan dilaporkan apa adanya, jujur, dan dapat dipertanggungjawabkan.",
-      "about.v2.t": "Profesional",
-      "about.v2.d": "Tim berpengalaman dengan peralatan lapangan yang terawat dan prosedur standar.",
-      "about.v3.t": "Kepuasan Klien",
-      "about.v3.d": "Kepuasan klien adalah prioritas kami dalam setiap pekerjaan.",
+      "about.v1.t": "Profesional",
+      "about.v1.d": "Tenaga ahli berpengalaman.",
+      "about.v2.t": "Akurat",
+      "about.v2.d": "Hasil data akurat dan dapat dipertanggungjawabkan.",
+      "about.v3.t": "Aman",
+      "about.v3.d": "Mengutamakan keselamatan dan kesehatan kerja.",
       "gal.eyebrow": "Dokumentasi Proyek",
       "gal.title": "Bekerja di berbagai kondisi lapangan.",
-      "gal.lead": "Dari tepi sungai hingga lahan perkebunan, tim kami siap turun ke lokasi Anda.",
+      "gal.lead": "Dari perairan, rawa, hingga kawasan perkotaan, tim kami siap turun ke lokasi Anda.",
       "gal.c1": "Pengeboran di perairan sungai",
       "gal.c2": "Pengeboran tanah (boring)",
       "gal.c3": "Uji lapangan di area perkebunan",
@@ -72,15 +77,15 @@
       "contact.mapTitle": "Peta lokasi kantor CV. Banua Prima Geoteknik",
       "contact.openMap": "Buka di Google Maps",
       "band.title": "Butuh data tanah untuk proyek Anda?",
-      "footer.about": "Layanan penyelidikan tanah dan konsultasi geoteknik untuk pembangunan yang aman, efisien, dan berkualitas.",
+      "footer.about": "Jasa investigasi tanah (soil investigation) dan rekayasa geoteknik — data akurat, fondasi kuat, konstruksi selamat.",
       "footer.services": "Layanan",
       "footer.rights": "Hak cipta dilindungi.",
       "wa.msg": "Halo CV. Banua Prima Geoteknik, saya ingin konsultasi mengenai layanan penyelidikan tanah.",
       "doc.title": "CV. Banua Prima Geoteknik — Solusi Geoteknik Terpercaya",
       "nav.portfolio": "Portofolio",
-      "pf.eyebrow": "Portofolio",
+      "pf.eyebrow": "Portofolio & Rekam Jejak",
       "pf.title": "Proyek yang telah kami selesaikan.",
-      "pf.lead": "Sebagian pekerjaan penyelidikan tanah yang telah kami tuntaskan. Klik proyek untuk melihat foto-fotonya.",
+      "pf.lead": "Penyelidikan tanah yang telah kami tuntaskan di Kalimantan Selatan dan Kalimantan Tengah. Klik proyek untuk melihat foto-fotonya.",
       "pf.photos": "foto",
       "pf.view": "Lihat foto proyek",
       "pf.location": "Lokasi",
@@ -89,7 +94,41 @@
       "pf.cta": "Konsultasi proyek serupa",
       "pf.prev": "Foto sebelumnya",
       "pf.next": "Foto berikutnya",
-      "pf.close": "Tutup"
+      "pf.close": "Tutup",
+      "stat.aria": "Angka perusahaan",
+      "stat.1.n": "50+",
+      "stat.1.l": "Proyek selesai",
+      "stat.2.n": "100%",
+      "stat.2.l": "Komitmen kualitas",
+      "stat.3.n": "Kalimantan",
+      "stat.3.l": "Jangkauan layanan di seluruh Kalimantan",
+      "stat.4.n": "Akurat",
+      "stat.4.l": "Data akurat, hasil terpercaya",
+      "svc.s5.t": "Pengujian Laboratorium Tanah",
+      "svc.s5.d": "Pengujian sampel tanah di laboratorium untuk mendapatkan sifat fisik dan parameter teknis tanah sebagai dasar analisis fondasi.",
+      "svc.s6.t": "Konsultasi Geoteknik",
+      "svc.s6.d": "Kajian dan rekomendasi teknis oleh tim engineer geoteknik berpengalaman untuk meminimalkan risiko ketidakpastian dalam proyek konstruksi.",
+      "about.lead2": "Keberhasilan infrastruktur sipil maupun komersial berawal dari pemahaman mendalam terhadap karakteristik tanah tempatnya berpijak. Karena itu kami memadukan tim engineer geoteknik berpengalaman dengan instrumentasi uji lapangan modern untuk menghasilkan analisis teknis yang tajam, solutif, dan efisien secara biaya.",
+      "about.v4.t": "Terpercaya",
+      "about.v4.d": "Mitra terpercaya untuk setiap proyek Anda.",
+      "why.eyebrow": "Mengapa Memilih Kami",
+      "why.title": "Bukan sekadar penyedia jasa uji tanah biasa.",
+      "why.p1": "Di industri konstruksi yang dinamis, ketepatan data awal adalah penentu keselamatan seluruh struktur bangunan dan efisiensi investasi Anda. Kami adalah mitra strategis yang mengeliminasi spekulasi bawah tanah secara total.",
+      "why.p2": "Kami menggabungkan kekuatan armada mekanis yang tangguh dengan ketajaman analisis keteknikan untuk memastikan proyek Anda berdiri di atas fondasi yang paling aman dan efisien.",
+      "why.c1.t": "Armada mekanis tangguh",
+      "why.c1.d": "Mesin sondir mekanis & hidrolik serta bor inti untuk darat, rawa, dan perairan.",
+      "why.c2.t": "Analisis keteknikan tajam",
+      "why.c2.d": "Engineer geoteknik berpengalaman dengan rekomendasi yang solutif.",
+      "why.c3.t": "Aman & ekonomis",
+      "why.c3.d": "Rekomendasi desain fondasi yang paling aman dan efisien biaya.",
+      "why.c4.t": "Tepat waktu",
+      "why.c4.d": "Data geoteknik akurat dan tepat waktu untuk keberhasilan proyek.",
+      "why.imgAlt": "Tim lapangan dengan mesin sondir dan papan titik soil investigation di Kab. Tanah Bumbu",
+      "pf.track": "Proyek lain yang telah ditangani",
+      "gal.c5": "Pengeboran inti (borehole) BH-2",
+      "gal.c6": "Uji sondir mekanis",
+      "gal.c7": "Tim sondir di lapangan",
+      "contact.email": "Email"
     },
     "en": {
       "skip": "Skip to content",
@@ -105,36 +144,36 @@
       "cta.quote": "Request a Quote",
       "hero.eyebrow": "Trusted Geotechnical Solutions",
       "hero.title": "<em>Accurate</em> soil investigation for safer construction.",
-      "hero.lead": "We provide soil investigation and geotechnical consulting services to support safe, efficient, and high-quality planning and construction.",
+      "hero.lead": "A trusted partner for soil investigation, geotechnical testing, surveys, and engineering consulting that support safe, efficient, and sustainable construction.",
       "hero.imgAlt": "CV. Banua Prima Geoteknik team drilling soil from a raft on a riverbank",
-      "hero.badgeT": "Integrity & Professionalism",
-      "hero.badgeS": "Client satisfaction is our priority.",
+      "hero.badgeT": "Professional · Accurate · On Time",
+      "hero.badgeS": "Accurate data, strong foundations, safe construction.",
       "svc.eyebrow": "Our Services",
-      "svc.title": "Complete geotechnical services, from field work to recommendations.",
-      "svc.lead": "Reliable soil data is the foundation of every design and construction decision.",
-      "svc.s1.t": "Cone Penetration Test",
-      "svc.s1.d": "Cone penetration testing (CPT/sondir) to determine bearing capacity and the depth of hard soil layers.",
-      "svc.s2.t": "Boring",
-      "svc.s2.d": "Deep soil drilling and SPT testing for sampling and stratigraphic profiling.",
-      "svc.s3.t": "Soil Investigation",
-      "svc.s3.d": "Integrated soil investigation: field and laboratory tests for engineering soil parameters.",
-      "svc.s4.t": "Geotechnical Consulting",
-      "svc.s4.d": "Expert analysis and recommendations for foundations, slope stability, and ground improvement.",
+      "svc.title": "Complete geotechnical services, from the field to the laboratory.",
+      "svc.lead": "From preliminary investigation, field testing, and sampling to laboratory testing and a final report that guides foundation design.",
+      "svc.s1.t": "Soil Investigation",
+      "svc.s1.d": "Comprehensive bearing-capacity and slope-stability analysis, with technical recommendations for the safest, most economical foundation design.",
+      "svc.s2.t": "Borehole (Deep Boring)",
+      "svc.s2.d": "Core drilling through rock layers to identify vertical soil stratigraphy, combined with Standard Penetration Tests (SPT) at measured intervals.",
+      "svc.s3.t": "Cone Penetration Test (CPT)",
+      "svc.s3.d": "High-accuracy static penetration testing with mechanical and hydraulic CPT rigs to map the depth of the hard bearing layer.",
+      "svc.s4.t": "Hand Boring",
+      "svc.s4.d": "Manual shallow investigation to take undisturbed samples (UDS) and identify soil layers and groundwater level — ideal for sites with limited working space.",
       "about.eyebrow": "About Us",
-      "about.title": "Your geotechnical partner in Banjarbaru, South Kalimantan.",
-      "about.lead": "CV. Banua Prima Geoteknik provides soil investigation and geotechnical consulting services to support safe, efficient, and high-quality planning and construction — on land, swamps, and waterways.",
+      "about.title": "Accurate data, strong foundations, safe construction.",
+      "about.lead": "CV. Banua Prima Geoteknik is a specialist in soil investigation and geotechnical engineering. As a strategic partner, we deliver accurate, objective, and comprehensive subsurface data that supports technical planning and minimises uncertainty in construction projects.",
       "about.img1": "Field crew holding a soil test information board on a plantation site",
       "about.img2": "Team with a soil drilling rig and project board",
       "about.img3": "Team performing a cone penetration test on open land",
-      "about.v1.t": "Integrity",
-      "about.v1.d": "Field data reported as it is — honest and accountable.",
-      "about.v2.t": "Professional",
-      "about.v2.d": "An experienced team with well-maintained field equipment and standard procedures.",
-      "about.v3.t": "Client Satisfaction",
-      "about.v3.d": "Client satisfaction is our priority in every project.",
+      "about.v1.t": "Professional",
+      "about.v1.d": "An experienced team of experts.",
+      "about.v2.t": "Accurate",
+      "about.v2.d": "Accurate, accountable data.",
+      "about.v3.t": "Safe",
+      "about.v3.d": "Occupational health and safety come first.",
       "gal.eyebrow": "Project Documentation",
       "gal.title": "Working in all kinds of field conditions.",
-      "gal.lead": "From riverbanks to plantations, our team is ready to come to your site.",
+      "gal.lead": "From waterways and swamps to urban areas, our team is ready to come to your site.",
       "gal.c1": "Drilling on a river",
       "gal.c2": "Soil boring",
       "gal.c3": "Field testing on a plantation",
@@ -147,15 +186,15 @@
       "contact.mapTitle": "Map of CV. Banua Prima Geoteknik office",
       "contact.openMap": "Open in Google Maps",
       "band.title": "Need soil data for your project?",
-      "footer.about": "Soil investigation and geotechnical consulting services for safe, efficient, and high-quality construction.",
+      "footer.about": "Soil investigation and geotechnical engineering services — accurate data, strong foundations, safe construction.",
       "footer.services": "Services",
       "footer.rights": "All rights reserved.",
       "wa.msg": "Hello CV. Banua Prima Geoteknik, I would like to consult about your soil investigation services.",
       "doc.title": "CV. Banua Prima Geoteknik — Trusted Geotechnical Solutions",
       "nav.portfolio": "Portfolio",
-      "pf.eyebrow": "Portfolio",
+      "pf.eyebrow": "Portfolio & Track Record",
       "pf.title": "Projects we have completed.",
-      "pf.lead": "A selection of soil investigation work we have delivered. Click a project to see its photos.",
+      "pf.lead": "Soil investigations we have completed across South and Central Kalimantan. Click a project to view its photos.",
       "pf.photos": "photos",
       "pf.view": "View project photos",
       "pf.location": "Location",
@@ -164,71 +203,504 @@
       "pf.cta": "Discuss a similar project",
       "pf.prev": "Previous photo",
       "pf.next": "Next photo",
-      "pf.close": "Close"
+      "pf.close": "Close",
+      "stat.aria": "Company figures",
+      "stat.1.n": "50+",
+      "stat.1.l": "Projects completed",
+      "stat.2.n": "100%",
+      "stat.2.l": "Commitment to quality",
+      "stat.3.n": "Kalimantan",
+      "stat.3.l": "Service coverage across Kalimantan",
+      "stat.4.n": "Accurate",
+      "stat.4.l": "Accurate data, reliable results",
+      "svc.s5.t": "Laboratory Soil Testing",
+      "svc.s5.d": "Laboratory testing of soil samples to obtain physical properties and engineering parameters for foundation analysis.",
+      "svc.s6.t": "Geotechnical Consulting",
+      "svc.s6.d": "Technical studies and recommendations by experienced geotechnical engineers to minimise uncertainty in construction projects.",
+      "about.lead2": "Every successful civil or commercial structure starts with a deep understanding of the ground beneath it. That is why we combine experienced geotechnical engineers with modern field-testing instruments to deliver sharp, practical, and cost-efficient technical analysis.",
+      "about.v4.t": "Trusted",
+      "about.v4.d": "A trusted partner for every project.",
+      "why.eyebrow": "Why Choose Us",
+      "why.title": "More than just a soil testing provider.",
+      "why.p1": "In a dynamic construction industry, accurate early data determines the safety of the whole structure and the efficiency of your investment. We are a strategic partner that removes subsurface guesswork entirely.",
+      "why.p2": "We combine a robust mechanical fleet with sharp engineering analysis to make sure your project stands on the safest, most efficient foundation.",
+      "why.c1.t": "Robust mechanical fleet",
+      "why.c1.d": "Mechanical & hydraulic CPT rigs and core drills for land, swamps, and water.",
+      "why.c2.t": "Sharp engineering analysis",
+      "why.c2.d": "Experienced geotechnical engineers with practical recommendations.",
+      "why.c3.t": "Safe & economical",
+      "why.c3.d": "Foundation design recommendations that are safe and cost-efficient.",
+      "why.c4.t": "On time",
+      "why.c4.d": "Accurate, on-time geotechnical data for project success.",
+      "why.imgAlt": "Field team with a CPT rig and soil investigation point board in Tanah Bumbu Regency",
+      "pf.track": "Other projects we have handled",
+      "gal.c5": "Core drilling at borehole BH-2",
+      "gal.c6": "Mechanical cone penetration test",
+      "gal.c7": "CPT crew on site",
+      "contact.email": "Email"
     }
   },
   "portfolio": [
     {
       "title": {
-        "id": "Penyelidikan Tanah di Tepi Sungai",
-        "en": "Riverbank Soil Investigation"
-      },
-      "category": {
-        "id": "Sondir & Boring",
-        "en": "CPT & Boring"
-      },
-      "location": "Kalimantan Selatan",
-      "year": "",
-      "client": "",
-      "desc": {
-        "id": "Pengujian tanah di area perairan sungai untuk mendapatkan data daya dukung tanah sebagai dasar perencanaan fondasi.",
-        "en": "Soil testing at a river site to obtain bearing-capacity data for foundation design."
-      },
-      "photos": [
-        "assets/img/hero-sondir-sungai.jpg",
-        "assets/img/proyek-1.jpg"
-      ]
-    },
-    {
-      "title": {
-        "id": "Uji Lapangan Area Perkebunan",
-        "en": "Plantation Site Field Testing"
-      },
-      "category": {
-        "id": "Soil Investigation",
-        "en": "Soil Investigation"
-      },
-      "location": "Kalimantan Selatan",
-      "year": "",
-      "client": "",
-      "desc": {
-        "id": "Penyelidikan tanah di lahan perkebunan untuk perencanaan bangunan dan infrastruktur pendukung.",
-        "en": "Soil investigation on plantation land for planning buildings and supporting infrastructure."
-      },
-      "photos": [
-        "assets/img/proyek-2.jpg"
-      ]
-    },
-    {
-      "title": {
-        "id": "Uji Sondir di Lahan Terbuka",
-        "en": "CPT on Open Land"
+        "id": "SPKLU Siring Menara Pandang",
+        "en": "EV Charging Station (SPKLU) Siring Menara Pandang"
       },
       "category": {
         "id": "Sondir",
         "en": "CPT (Sondir)"
       },
-      "location": "Kalimantan Selatan",
+      "location": "Jl. Kapten Piere Tendean, Banjarmasin Tengah, Kal-Sel",
+      "year": "",
+      "client": "PT. Badingsanakan Jaya Abadi",
+      "desc": {
+        "id": "Uji sondir untuk rencana pembangunan Stasiun Pengisian Kendaraan Listrik Umum (SPKLU) di kawasan Siring Menara Pandang, Banjarmasin.",
+        "en": "Cone penetration testing for a planned public EV charging station (SPKLU) at Siring Menara Pandang, Banjarmasin."
+      },
+      "photos": [
+        "assets/img/portfolio/spklu-siring-menara-pandang.jpg"
+      ]
+    },
+    {
+      "title": {
+        "id": "Polsek & Asrama Candi Laras",
+        "en": "Police Station & Dormitory, Candi Laras"
+      },
+      "category": {
+        "id": "Sondir",
+        "en": "CPT (Sondir)"
+      },
+      "location": "Baringin, Kec. Candi Laras, Kab. Tapin, Kal-Sel",
+      "year": "",
+      "client": "CV. Alfarizi Jasa Konsultan",
+      "desc": {
+        "id": "Uji sondir di lahan rawa tergenang untuk rencana pembangunan Polsek dan asrama.",
+        "en": "Cone penetration testing on flooded swampland for a planned police station and dormitory."
+      },
+      "photos": [
+        "assets/img/portfolio/polsek-asrama-candi-laras.jpg"
+      ]
+    },
+    {
+      "title": {
+        "id": "Gedung OSS GI Trisakti",
+        "en": "OSS Building, Trisakti Substation"
+      },
+      "category": {
+        "id": "Sondir",
+        "en": "CPT (Sondir)"
+      },
+      "location": "GI Trisakti ULTG Banjarmasin, Kal-Sel",
       "year": "",
       "client": "",
       "desc": {
-        "id": "Uji sondir untuk mengetahui perlawanan konus dan kedalaman tanah keras di lokasi rencana pembangunan.",
-        "en": "Cone penetration testing to determine cone resistance and depth of hard soil at a planned construction site."
+        "id": "Uji sondir untuk rencana pembangunan gedung OSS di area Gardu Induk Trisakti, Banjarmasin.",
+        "en": "Cone penetration testing for a planned OSS building at the Trisakti substation, Banjarmasin."
       },
       "photos": [
-        "assets/img/proyek-3.jpg",
-        "assets/img/proyek-1.jpg"
+        "assets/img/portfolio/gedung-oss-gi-trisakti.jpg"
       ]
+    },
+    {
+      "title": {
+        "id": "Soil Investigation Kec. Angsana",
+        "en": "Soil Investigation, Angsana"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Kec. Angsana, Kab. Tanah Bumbu, Kal-Sel",
+      "year": "",
+      "client": "",
+      "desc": {
+        "id": "Penyelidikan tanah dengan mesin sondir untuk mendapatkan data daya dukung tanah di area perkebunan.",
+        "en": "Soil investigation with a CPT rig to obtain bearing-capacity data on a plantation site."
+      },
+      "photos": [
+        "assets/img/portfolio/soil-investigation-angsana.jpg"
+      ]
+    },
+    {
+      "title": {
+        "id": "Borehole di Area Perairan",
+        "en": "Over-water Borehole Drilling"
+      },
+      "category": {
+        "id": "Borehole (Deep Boring)",
+        "en": "Borehole (Deep Boring)"
+      },
+      "location": "",
+      "year": "",
+      "client": "",
+      "desc": {
+        "id": "Pengeboran inti (deep boring) dari platform kayu di area perairan untuk mengidentifikasi lapisan tanah di bawah dasar air.",
+        "en": "Deep core drilling from a timber platform over water to identify the soil layers beneath the waterbed."
+      },
+      "photos": [
+        "assets/img/portfolio/borehole-perairan-2.jpg",
+        "assets/img/portfolio/borehole-perairan-1.jpg"
+      ]
+    },
+    {
+      "title": {
+        "id": "Pembangunan PKS & Jetty",
+        "en": "Palm Oil Mill (PKS) & Jetty"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Marabahan, Kal-Sel",
+      "year": "",
+      "client": "PT. BPP",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Jembatan Rangka C75",
+        "en": "C75 Truss Bridge"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Lamandau, Kal-Teng",
+      "year": "",
+      "client": "PT. Indo Tama Konstruksi",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Pembangunan Pondasi Boiler",
+        "en": "Boiler Foundation"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Kotawaringin Timur, Kal-Teng",
+      "year": "",
+      "client": "PT. SJSK",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Proyek MILL",
+        "en": "Mill Project"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Pulau Laut Tengah, Kotabaru, Kal-Sel",
+      "year": "",
+      "client": "PT. MSIM",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Main Facility",
+        "en": "Main Facility"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Sebamban, Tanah Bumbu, Kal-Sel",
+      "year": "",
+      "client": "PT. Buma",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Pembangunan Bundaran Gunung Tinggi",
+        "en": "Gunung Tinggi Roundabout"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Batulicin, Kal-Sel",
+      "year": "",
+      "client": "CV. Natali Litta Jaya",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Main Road Hauling",
+        "en": "Main Hauling Road"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Kab. Tabalong, Kal-Sel",
+      "year": "",
+      "client": "PT. Jhonlin Bara Tama",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Bendungan Riam Kiwa",
+        "en": "Riam Kiwa Dam"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Kab. Banjar, Kal-Sel",
+      "year": "",
+      "client": "PT. Hilmy Anugerah",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Teknik Longsoran Kolam Tambang",
+        "en": "Mine Pit Slope Failure Engineering"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Sungai Danau, Tanah Bumbu, Kal-Sel",
+      "year": "",
+      "client": "PT. MUAB",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Bulking Tersus",
+        "en": "Special Terminal (Tersus) Bulking"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Marabahan, Kal-Sel",
+      "year": "",
+      "client": "PT. MTC",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Gedung PTUN Palangkaraya",
+        "en": "Palangkaraya Administrative Court Building"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Palangkaraya, Kal-Teng",
+      "year": "",
+      "client": "PT. Bumi Madani",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Gedung PTUN Banjarmasin",
+        "en": "Banjarmasin Administrative Court Building"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Banjarmasin, Kal-Sel",
+      "year": "",
+      "client": "PT. Bumi Madani",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Main Road Hauling",
+        "en": "Main Hauling Road"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Binuang, Kal-Sel",
+      "year": "",
+      "client": "PT. AGM",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Pembangunan Gedung Serbaguna",
+        "en": "Multipurpose Building"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Kab. Tapin, Kal-Sel",
+      "year": "",
+      "client": "CV. Hikmah Mulia Konsultan",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Perumahan Airsam Sejahtera Permai",
+        "en": "Airsam Sejahtera Permai Housing"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Banjarmasin, Kal-Sel",
+      "year": "",
+      "client": "PT. Awang Sejahtera Permai",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Pembangunan Kantor & Mess",
+        "en": "Office & Mess Building"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Sebamban, Tanah Bumbu, Kal-Sel",
+      "year": "",
+      "client": "PT. Intercon Dayas Santosa",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Pembangunan Jembatan Sei Pesanan",
+        "en": "Sei Pesanan Bridge"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Kec. Kahayan Kuala, Kal-Teng",
+      "year": "",
+      "client": "CV. Eastern Bangun Perkasa",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Pembangunan Tower",
+        "en": "Tower Construction"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Pundu, Kal-Teng",
+      "year": "",
+      "client": "PT. Testa Daya Elektrika",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Waterfront City",
+        "en": "Waterfront City"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Palangkaraya, Kal-Teng",
+      "year": "",
+      "client": "CV. Indopia Mega Sarana",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
+    },
+    {
+      "title": {
+        "id": "Pembangunan Gedung",
+        "en": "Building Construction"
+      },
+      "category": {
+        "id": "Soil Investigation",
+        "en": "Soil Investigation"
+      },
+      "location": "Banjarmasin, Kal-Sel",
+      "year": "",
+      "client": "PT. Tropical Sarana Mutiguna",
+      "desc": {
+        "id": "",
+        "en": ""
+      },
+      "photos": []
     }
   ]
 }

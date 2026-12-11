@@ -24,7 +24,7 @@ Lewat admin Anda bisa mengganti logo, favicon, foto hero & proyek, mengelola por
 ## 3. Mengedit
 
 - **Gambar**: klik *Ganti gambar*, pilih file JPG/PNG/WebP. Foto otomatis diperkecil (maks. 1920 px) agar website tetap cepat.
-- **Portofolio**: klik *+ Tambah proyek*, isi nama proyek (ID & EN), jenis pekerjaan, lokasi, tahun, klien (opsional), dan deskripsi. Klik *+ Tambah foto* (bisa pilih beberapa foto sekaligus). Foto pertama jadi sampul; urutan foto diatur dengan tombol ‹ ›, urutan proyek dengan *Naikkan/Turunkan*. Proyek tanpa foto tidak ditampilkan.
+- **Portofolio**: klik *+ Tambah proyek*, isi nama proyek (ID & EN), jenis pekerjaan, lokasi, tahun, klien (opsional), dan deskripsi. Klik *+ Tambah foto* (bisa pilih beberapa foto sekaligus). Foto pertama jadi sampul; urutan foto diatur dengan tombol ‹ ›, urutan proyek dengan *Naikkan/Turunkan*. Proyek tanpa foto tampil di daftar "Proyek lain yang telah ditangani".
 - **Teks (ID / EN)**: pilih tab bahasa, ubah teks. Pada judul hero, kata di antara `<em>` dan `</em>` tampil berwarna merah.
 - **Kontak**: nomor WhatsApp ditulis format internasional tanpa `+`, mis. `6282350248531`.
 - Klik **Simpan perubahan**. Tunggu 1–2 menit lalu refresh website.

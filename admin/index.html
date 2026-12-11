@@ -173,7 +173,7 @@ summary{cursor:pointer;font-weight:600;color:var(--black);min-height:32px;displa
     </section>
     <section class="panel hidden" id="tab-portfolio">
       <div class="pf-head">
-        <div><h2>Portofolio</h2><p class="lead">Proyek yang sudah selesai. Foto pertama jadi sampul. Proyek tanpa foto tidak ditampilkan.</p></div>
+        <div><h2>Portofolio</h2><p class="lead">Proyek yang sudah selesai. Proyek dengan foto tampil sebagai kartu galeri (foto pertama jadi sampul); proyek tanpa foto tampil di daftar rekam jejak.</p></div>
         <button class="btn btn-primary btn-sm" type="button" id="pfAdd">+ Tambah proyek</button>
       </div>
       <div id="pfList"></div>
@@ -216,10 +216,14 @@ var IMAGES=[
   {key:'hero',title:'Foto utama (hero)',desc:'Bagian atas website & foto besar di galeri.',kind:'photo'},
   {key:'project1',title:'Foto proyek 1',desc:'Tentang Kami & galeri — "Pengeboran tanah".',kind:'photo'},
   {key:'project2',title:'Foto proyek 2',desc:'Tentang Kami (foto besar) & galeri.',kind:'photo'},
-  {key:'project3',title:'Foto proyek 3',desc:'Tentang Kami & galeri — "Uji sondir".',kind:'photo'}
+  {key:'project3',title:'Foto proyek 3',desc:'Tentang Kami & galeri — "Uji sondir".',kind:'photo'},
+  {key:'why',title:'Foto "Mengapa Memilih Kami"',desc:'Bagian Mengapa Memilih Kami (latar hitam).',kind:'photo'},
+  {key:'project4',title:'Foto galeri 5',desc:'Galeri — "Pengeboran inti (borehole)".',kind:'photo'},
+  {key:'project5',title:'Foto galeri 6',desc:'Galeri — "Uji sondir mekanis".',kind:'photo'},
+  {key:'project6',title:'Foto galeri 7',desc:'Galeri — "Tim sondir di lapangan".',kind:'photo'}
 ];
 var GROUPS=[
-  ['Menu & tombol',/^(nav|cta|skip)/],['Bagian atas (hero)',/^hero/],['Layanan',/^svc/],['Tentang Kami',/^about/],
+  ['Menu & tombol',/^(nav|cta|skip)/],['Bagian atas (hero)',/^hero/],['Angka perusahaan',/^stat/],['Layanan',/^svc/],['Tentang Kami',/^about/],['Mengapa Memilih Kami',/^why/],
   ['Portofolio (judul bagian)',/^pf/],['Galeri proyek',/^gal/],['Kontak',/^contact/],['Banner ajakan',/^band/],['Footer',/^footer/],['Lainnya',/./]
 ];
 var LABELS={
@@ -232,11 +236,17 @@ var LABELS={
   'pf.eyebrow':'Label bagian','pf.title':'Judul bagian','pf.lead':'Subjudul','pf.photos':'Kata "foto" pada jumlah foto','pf.view':'Teks "lihat foto" di kartu','pf.location':'Label lokasi','pf.year':'Label tahun','pf.client':'Label klien','pf.cta':'Tombol WA di detail proyek','pf.prev':'Tombol foto sebelumnya (pembaca layar)','pf.next':'Tombol foto berikutnya (pembaca layar)','pf.close':'Tombol tutup (pembaca layar)',
   'contact.eyebrow':'Label bagian','contact.title':'Judul bagian','contact.lead':'Subjudul','contact.phone':'Label telepon','contact.addr':'Label alamat','contact.mapTitle':'Judul peta (pembaca layar)','contact.openMap':'Tombol buka Google Maps',
   'band.title':'Judul banner merah','footer.about':'Deskripsi singkat di footer','footer.services':'Judul kolom layanan','footer.rights':'Teks hak cipta',
+  'stat.aria':'Nama bagian angka (pembaca layar)','stat.1.n':'Angka 1','stat.1.l':'Angka 1: keterangan','stat.2.n':'Angka 2','stat.2.l':'Angka 2: keterangan','stat.3.n':'Angka 3','stat.3.l':'Angka 3: keterangan','stat.4.n':'Angka 4','stat.4.l':'Angka 4: keterangan',
+  'svc.s5.t':'Layanan 5: nama','svc.s5.d':'Layanan 5: deskripsi','svc.s6.t':'Layanan 6: nama','svc.s6.d':'Layanan 6: deskripsi',
+  'about.lead2':'Paragraf profil kedua','about.v4.t':'Nilai 4: judul','about.v4.d':'Nilai 4: teks',
+  'why.eyebrow':'Label bagian','why.title':'Judul bagian','why.p1':'Paragraf 1','why.p2':'Paragraf 2','why.c1.t':'Poin 1: judul','why.c1.d':'Poin 1: teks','why.c2.t':'Poin 2: judul','why.c2.d':'Poin 2: teks','why.c3.t':'Poin 3: judul','why.c3.d':'Poin 3: teks','why.c4.t':'Poin 4: judul','why.c4.d':'Poin 4: teks','why.imgAlt':'Deskripsi foto <small>(SEO & pembaca layar)</small>',
+  'pf.track':'Judul daftar proyek tanpa foto','gal.c5':'Keterangan foto galeri 5','gal.c6':'Keterangan foto galeri 6','gal.c7':'Keterangan foto galeri 7','contact.email':'Label email',
   'wa.msg':'Pesan otomatis saat klik WhatsApp','doc.title':'Judul tab browser / Google'
 };
 var CONTACT=[
   {key:'wa_number',label:'Nomor WhatsApp (format internasional)',hint:'Contoh: 6282350248531 — diawali 62, tanpa +, spasi, atau 0 di depan.',type:'tel'},
   {key:'phone_display',label:'Nomor telepon yang ditampilkan',hint:'Contoh: 0823-5024-8531'},
+  {key:'email',label:'Email',hint:'Contoh: banuaprimageoteknik@gmail.com',type:'email'},
   {key:'address',label:'Alamat kantor',multi:true},
   {key:'city',label:'Kota (di footer)'},
   {key:'map_query',label:'Lokasi untuk Google Maps',hint:'Alamat atau koordinat, mis. -3.4421,114.7330'}
