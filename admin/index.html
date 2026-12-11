@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Admin — CV. Banua Prima Geoteknik</title>
+<link rel="icon" type="image/png" href="../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#BC2522;--red-dark:#961B19;--black:#0A0A0A;--white:#fff;--ink:rgba(10,10,10,.88);--ink-2:rgba(10,10,10,.64);--line:rgba(10,10,10,.12);--soft:rgba(10,10,10,.04);--ease:cubic-bezier(.22,.61,.36,1)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:"Poppins",system-ui,sans-serif;font-size:15px;line-height:1.55;color:var(--ink);background:#fafafa}
+h1,h2,h3{margin:0;color:var(--black);line-height:1.2}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px;border-radius:6px}
+.hidden{display:none!important}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:999px;border:2px solid transparent;font:600 14px "Poppins",sans-serif;cursor:pointer;text-decoration:none;transition:background-color .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease),opacity .2s}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn-primary{background:var(--red);color:var(--white)}.btn-primary:hover:not(:disabled){background:var(--red-dark)}
+.btn-dark{background:var(--black);color:var(--white)}.btn-dark:hover:not(:disabled){background:#333}
+.btn-ghost{border-color:var(--line);background:var(--white);color:var(--black)}.btn-ghost:hover:not(:disabled){border-color:var(--black)}
+.btn-sm{min-height:36px;padding:6px 14px;font-size:13px}
+label{display:block;font-weight:600;font-size:13px;color:var(--black);margin-bottom:6px}
+.hint{font-size:12.5px;color:var(--ink-2);margin-top:4px}
+input[type=text],input[type=password],input[type=tel],textarea{width:100%;font:400 15px "Poppins",sans-serif;color:var(--black);background:var(--white);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;transition:border-color .2s var(--ease)}
+textarea{resize:vertical;min-height:44px;line-height:1.5}
+input:focus,textarea:focus{outline:none;border-color:var(--black)}
+.changed{border-color:var(--red)!important;background:rgba(188,37,34,.04)!important}
+.field{margin-bottom:16px}
+
+/* Login */
+.login{min-height:100vh;display:grid;place-items:center;padding:24px}
+.login-card{width:min(100%,460px);background:var(--white);border:1px solid var(--line);border-radius:18px;padding:32px;box-shadow:0 30px 60px -40px rgba(0,0,0,.5)}
+.login-card img{height:52px;margin-bottom:20px}
+.login-card h1{font-size:22px;margin-bottom:6px}
+.login-card>p{color:var(--ink-2);margin:0 0 20px}
+.row{display:flex;gap:12px}.row>*{flex:1}
+details{margin:8px 0 16px;font-size:14px}
+summary{cursor:pointer;font-weight:600;color:var(--black);min-height:32px;display:flex;align-items:center}
+.check{display:flex;align-items:center;gap:8px;font-weight:500;font-size:14px;margin-bottom:16px;cursor:pointer}
+.check input{width:18px;height:18px;accent-color:var(--red)}
+.err{background:rgba(188,37,34,.08);color:var(--red-dark);border:1px solid rgba(188,37,34,.3);padding:10px 12px;border-radius:10px;font-size:14px;margin-bottom:16px}
+
+/* App */
+.top{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:1px solid var(--line)}
+.top-in{max-width:1100px;margin:0 auto;padding:0 20px;height:64px;display:flex;align-items:center;gap:16px}
+.top img{height:34px}
+.top .repo{font-size:12.5px;color:var(--ink-2);margin-right:auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tabs{max-width:1100px;margin:0 auto;padding:0 20px;display:flex;gap:4px;overflow-x:auto}
+.tab{min-height:44px;padding:10px 16px;border:0;background:none;font:600 14px "Poppins",sans-serif;color:var(--ink-2);border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+.tab[aria-selected=true]{color:var(--black);border-color:var(--red)}
+.wrap{max-width:1100px;margin:0 auto;padding:24px 20px 140px}
+.panel h2{font-size:20px;margin-bottom:4px}
+.panel>p.lead{color:var(--ink-2);margin:0 0 20px}
+.img-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.img-card{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.img-card.pending{border-color:var(--red);box-shadow:0 0 0 2px rgba(188,37,34,.15)}
+.img-prev{aspect-ratio:16/10;background:repeating-conic-gradient(#f2f2f2 0 25%,#fff 0 50%) 0 0/16px 16px;display:grid;place-items:center;overflow:hidden}
+.img-prev img{max-width:100%;max-height:100%;object-fit:contain}
+.img-prev.photo img{width:100%;height:100%;object-fit:cover}
+.img-prev.dark{background:#0A0A0A}
+.img-body{padding:14px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.img-body h3{font-size:15px}
+.img-body p{margin:0;font-size:13px;color:var(--ink-2)}
+.img-actions{display:flex;gap:8px;margin-top:auto;padding-top:6px;flex-wrap:wrap}
+.badge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--white);background:var(--red);border-radius:6px;padding:2px 8px}
+.group{background:var(--white);border:1px solid var(--line);border-radius:14px;margin-bottom:16px;overflow:hidden}
+.group>summary{padding:14px 18px;font-size:16px;margin:0;list-style:none;justify-content:space-between}
+.group>summary::-webkit-details-marker{display:none}
+.group>summary::after{content:"+";font-size:22px;color:var(--ink-2)}
+.group[open]>summary::after{content:"–"}
+.group-body{padding:4px 18px 8px;border-top:1px solid var(--line)}
+.tline{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.tline:last-child{border-bottom:0}
+.tline .lbl{grid-column:1/-1;font-weight:600;font-size:13.5px;color:var(--black)}
+.tline .lbl small{font-weight:400;color:var(--ink-2)}
+.lang-tag{font-size:11px;font-weight:700;color:var(--ink-2);letter-spacing:.08em;margin-bottom:4px;display:block}
+.savebar{position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--black);color:var(--white);transform:translateY(110%);transition:transform .3s var(--ease)}
+.savebar.show{transform:none}
+.savebar-in{max-width:1100px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.savebar-in span{margin-right:auto;font-size:14px}
+.savebar .btn-ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.3)}
+.toast{position:fixed;left:50%;top:20px;transform:translate(-50%,-150%);z-index:40;background:var(--white);border:1px solid var(--line);border-left:5px solid var(--black);border-radius:12px;padding:14px 18px;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);max-width:min(92vw,520px);transition:transform .3s var(--ease);font-size:14px}
+.toast.show{transform:translate(-50%,0)}
+.toast.ok{border-left-color:#0A0A0A}.toast.bad{border-left-color:var(--red)}
+.spinner{width:16px;height:16px;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.loading{padding:60px 0;text-align:center;color:var(--ink-2)}
+@media (max-width:720px){.tline{grid-template-columns:1fr}.top .repo{display:none}.top-in{gap:8px}.top .btn{padding:6px 12px}}
+@media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+</style>
+</head>
+<body>
+
+<!-- LOGIN -->
+<section class="login" id="loginView">
+  <form class="login-card" id="loginForm" autocomplete="off">
+    <img src="../assets/img/logo.png" alt="CV. Banua Prima Geoteknik">
+    <h1>Admin Website</h1>
+    <p>Masuk dengan GitHub token untuk mengedit gambar dan teks website.</p>
+    <div class="err hidden" id="loginErr" role="alert"></div>
+    <div class="field">
+      <label for="token">GitHub token</label>
+      <input type="password" id="token" required placeholder="github_pat_..." spellcheck="false">
+      <div class="hint">Cara membuat token: lihat <a href="https://github.com/rizkyyyaw/banua-prima-geoteknik/blob/main/PANDUAN-ADMIN.md" target="_blank" rel="noopener">PANDUAN-ADMIN.md</a>.</div>
+    </div>
+    <details id="repoBox">
+      <summary>Pengaturan repository</summary>
+      <div class="row" style="margin-top:10px">
+        <div class="field"><label for="owner">Pemilik (owner)</label><input type="text" id="owner" required spellcheck="false"></div>
+        <div class="field"><label for="repo">Nama repo</label><input type="text" id="repo" required spellcheck="false"></div>
+      </div>
+      <div class="field"><label for="branch">Branch</label><input type="text" id="branch" placeholder="otomatis (default branch)" spellcheck="false"></div>
+    </details>
+    <label class="check"><input type="checkbox" id="remember"> Ingat saya di perangkat ini</label>
+    <button class="btn btn-primary" type="submit" id="loginBtn" style="width:100%">Masuk</button>
+  </form>
+</section>
+
+<!-- APP -->
+<div id="appView" class="hidden">
+  <header class="top">
+    <div class="top-in">
+      <img src="../assets/img/logo.png" alt="CV. Banua Prima Geoteknik">
+      <span class="repo" id="repoLabel"></span>
+      <a class="btn btn-ghost btn-sm" href="../" target="_blank" rel="noopener">Lihat website</a>
+      <button class="btn btn-ghost btn-sm" type="button" id="logoutBtn">Keluar</button>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab" role="tab" aria-selected="true" data-tab="images">Gambar</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="texts">Teks (ID / EN)</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="contact">Kontak</button>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="loading" id="loadingBox">Memuat konten…</div>
+    <section class="panel hidden" id="tab-images">
+      <h2>Gambar</h2>
+      <p class="lead">Pilih gambar baru lalu klik <b>Simpan perubahan</b>. Foto otomatis dikompres agar website tetap cepat.</p>
+      <div class="img-grid" id="imgGrid"></div>
+    </section>
+    <section class="panel hidden" id="tab-texts">
+      <h2>Teks</h2>
+      <p class="lead">Edit teks Bahasa Indonesia dan English berdampingan. Kolom yang diubah ditandai merah.</p>
+      <div id="textGroups"></div>
+    </section>
+    <section class="panel hidden" id="tab-contact">
+      <h2>Kontak</h2>
+      <p class="lead">Nomor WhatsApp dipakai untuk semua tombol WhatsApp di website.</p>
+      <div class="group" style="padding:18px" id="contactBox"></div>
+    </section>
+  </main>
+</div>
+
+<div class="savebar" id="saveBar" role="region" aria-label="Perubahan belum disimpan">
+  <div class="savebar-in">
+    <span id="pendingText">Ada perubahan belum disimpan</span>
+    <button class="btn btn-ghost btn-sm" type="button" id="discardBtn">Batalkan semua</button>
+    <button class="btn btn-primary" type="button" id="saveBtn">Simpan perubahan</button>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+'use strict';
+var $=function(s){return document.querySelector(s);};
+var IS_LOCAL=/^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+var qs=new URLSearchParams(location.search);
+var API=(IS_LOCAL&&qs.get('api'))||'https://api.github.com';
+var CONTENT_PATH='content.json';
+
+var IMAGES=[
+  {key:'logo',title:'Logo (latar terang)',desc:'Header website. Disarankan PNG transparan.',kind:'logo'},
+  {key:'logo_white',title:'Logo (latar gelap)',desc:'Footer. PNG transparan dengan teks putih.',kind:'logo',dark:true},
+  {key:'favicon',title:'Ikon tab browser (favicon)',desc:'Persegi, PNG transparan.',kind:'icon'},
+  {key:'hero',title:'Foto utama (hero)',desc:'Bagian atas website & foto besar di galeri.',kind:'photo'},
+  {key:'project1',title:'Foto proyek 1',desc:'Tentang Kami & galeri — "Pengeboran tanah".',kind:'photo'},
+  {key:'project2',title:'Foto proyek 2',desc:'Tentang Kami (foto besar) & galeri.',kind:'photo'},
+  {key:'project3',title:'Foto proyek 3',desc:'Tentang Kami & galeri — "Uji sondir".',kind:'photo'}
+];
+var GROUPS=[
+  ['Menu & tombol',/^(nav|cta|skip)/],['Bagian atas (hero)',/^hero/],['Layanan',/^svc/],['Tentang Kami',/^about/],
+  ['Galeri proyek',/^gal/],['Kontak',/^contact/],['Banner ajakan',/^band/],['Footer',/^footer/],['Lainnya',/./]
+];
+var LABELS={
+  'skip':'Tautan "lewati ke konten" (untuk pembaca layar)','nav.home':'Menu: Beranda','nav.services':'Menu: Layanan','nav.about':'Menu: Tentang','nav.projects':'Menu: Proyek','nav.contact':'Menu: Kontak',
+  'cta.wa':'Tombol WA di header','cta.consult':'Tombol utama hero','cta.services':'Tombol kedua hero','cta.chat':'Tombol chat WA','cta.quote':'Tombol di banner merah',
+  'hero.eyebrow':'Teks kecil di atas judul','hero.title':'Judul utama <small>— apit kata dengan &lt;em&gt;…&lt;/em&gt; agar berwarna merah</small>','hero.lead':'Paragraf pembuka','hero.imgAlt':'Deskripsi foto utama <small>(untuk SEO & pembaca layar)</small>','hero.badgeT':'Kartu kecil: judul','hero.badgeS':'Kartu kecil: teks',
+  'svc.eyebrow':'Label bagian','svc.title':'Judul bagian','svc.lead':'Subjudul','svc.s1.t':'Layanan 1: nama','svc.s1.d':'Layanan 1: deskripsi','svc.s2.t':'Layanan 2: nama','svc.s2.d':'Layanan 2: deskripsi','svc.s3.t':'Layanan 3: nama','svc.s3.d':'Layanan 3: deskripsi','svc.s4.t':'Layanan 4: nama','svc.s4.d':'Layanan 4: deskripsi',
+  'about.eyebrow':'Label bagian','about.title':'Judul bagian','about.lead':'Paragraf profil perusahaan','about.img1':'Deskripsi foto proyek 2','about.img2':'Deskripsi foto proyek 1','about.img3':'Deskripsi foto proyek 3','about.v1.t':'Nilai 1: judul','about.v1.d':'Nilai 1: teks','about.v2.t':'Nilai 2: judul','about.v2.d':'Nilai 2: teks','about.v3.t':'Nilai 3: judul','about.v3.d':'Nilai 3: teks',
+  'gal.eyebrow':'Label bagian','gal.title':'Judul bagian','gal.lead':'Subjudul','gal.c1':'Keterangan foto utama','gal.c2':'Keterangan foto proyek 1','gal.c3':'Keterangan foto proyek 2','gal.c4':'Keterangan foto proyek 3',
+  'contact.eyebrow':'Label bagian','contact.title':'Judul bagian','contact.lead':'Subjudul','contact.phone':'Label telepon','contact.addr':'Label alamat','contact.mapTitle':'Judul peta (pembaca layar)','contact.openMap':'Tombol buka Google Maps',
+  'band.title':'Judul banner merah','footer.about':'Deskripsi singkat di footer','footer.services':'Judul kolom layanan','footer.rights':'Teks hak cipta',
+  'wa.msg':'Pesan otomatis saat klik WhatsApp','doc.title':'Judul tab browser / Google'
+};
+var CONTACT=[
+  {key:'wa_number',label:'Nomor WhatsApp (format internasional)',hint:'Contoh: 6282350248531 — diawali 62, tanpa +, spasi, atau 0 di depan.',type:'tel'},
+  {key:'phone_display',label:'Nomor telepon yang ditampilkan',hint:'Contoh: 0823-5024-8531'},
+  {key:'address',label:'Alamat kantor',multi:true},
+  {key:'city',label:'Kota (di footer)'},
+  {key:'map_query',label:'Lokasi untuk Google Maps',hint:'Alamat atau koordinat, mis. -3.4421,114.7330'}
+];
+
+var S={token:'',owner:'',repo:'',branch:'',content:null,orig:null,contentSha:'',pendingImg:{}};
+
+function store(){return localStorage.getItem('bpg-admin-remember')==='1'?localStorage:sessionStorage;}
+function toast(msg,type,ms){var t=$('#toast');t.innerHTML=msg;t.className='toast show '+(type||'');clearTimeout(t._h);t._h=setTimeout(function(){t.className='toast';},ms||4500);}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+
+function gh(path,opt){
+  opt=opt||{};
+  var h={'Accept':'application/vnd.github+json','Authorization':'Bearer '+S.token,'X-GitHub-Api-Version':'2022-11-28'};
+  if(opt.body)h['Content-Type']='application/json';
+  return fetch(API+path,{method:opt.method||'GET',headers:h,body:opt.body?JSON.stringify(opt.body):undefined,cache:'no-store'}).then(function(r){
+    return r.text().then(function(t){var j=null;try{j=t?JSON.parse(t):null;}catch(e){}
+      if(!r.ok){var e=new Error((j&&j.message)||('HTTP '+r.status));e.status=r.status;throw e;}return j;});
+  });
+}
+function rp(){return '/repos/'+encodeURIComponent(S.owner)+'/'+encodeURIComponent(S.repo);}
+function b64ToUtf8(b){var bin=atob(b.replace(/\s/g,''));var u=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i);return new TextDecoder().decode(u);}
+function utf8ToB64(s){var u=new TextEncoder().encode(s),bin='';for(var i=0;i<u.length;i+=0x8000)bin+=String.fromCharCode.apply(null,u.subarray(i,i+0x8000));return btoa(bin);}
+
+// ----- repo detection -----
+function detectRepo(){
+  var o='',r='';
+  var m=location.hostname.match(/^([^.]+)\.github\.io$/i);
+  if(m){o=m[1];var seg=location.pathname.split('/').filter(Boolean);r=(seg[0]&&seg[0]!=='admin')?seg[0]:(o+'.github.io');}
+  return {owner:localStorage.getItem('bpg-admin-owner')||o,repo:localStorage.getItem('bpg-admin-repo')||r,branch:localStorage.getItem('bpg-admin-branch')||''};
+}
+
+// ----- login -----
+function showErr(m){var e=$('#loginErr');e.textContent=m;e.classList.remove('hidden');}
+function login(){
+  $('#loginErr').classList.add('hidden');
+  var btn=$('#loginBtn');btn.disabled=true;btn.textContent='Memeriksa…';
+  return gh(rp()).then(function(info){
+    if(info.permissions&&info.permissions.push===false)throw Object.assign(new Error('Token tidak punya izin menulis (Contents: Read and write).'),{status:403});
+    if(!S.branch)S.branch=info.default_branch||'main';
+    localStorage.setItem('bpg-admin-owner',S.owner);localStorage.setItem('bpg-admin-repo',S.repo);
+    if($('#branch').value.trim())localStorage.setItem('bpg-admin-branch',S.branch);else localStorage.removeItem('bpg-admin-branch');
+    store().setItem('bpg-admin-token',S.token);
+    $('#loginView').classList.add('hidden');$('#appView').classList.remove('hidden');
+    $('#repoLabel').textContent=S.owner+'/'+S.repo+' · '+S.branch;
+    return loadContent();
+  }).catch(function(e){
+    sessionStorage.removeItem('bpg-admin-token');localStorage.removeItem('bpg-admin-token');
+    $('#loginView').classList.remove('hidden');$('#appView').classList.add('hidden');
+    showErr(e.status===401?'Token tidak valid atau sudah kedaluwarsa.':e.status===404?'Repository tidak ditemukan, atau token tidak punya akses ke repo ini. Periksa Pengaturan repository.':('Gagal masuk: '+e.message));
+  }).finally(function(){btn.disabled=false;btn.textContent='Masuk';});
+}
+$('#loginForm').addEventListener('submit',function(ev){
+  ev.preventDefault();
+  localStorage.setItem('bpg-admin-remember',$('#remember').checked?'1':'0');
+  S.token=$('#token').value.trim();S.owner=$('#owner').value.trim();S.repo=$('#repo').value.trim();S.branch=$('#branch').value.trim();
+  if(!S.owner||!S.repo){$('#repoBox').open=true;showErr('Isi pemilik dan nama repo.');return;}
+  login();
+});
+$('#logoutBtn').addEventListener('click',function(){
+  if(dirty()&&!confirm('Perubahan belum disimpan akan hilang. Keluar?'))return;
+  sessionStorage.removeItem('bpg-admin-token');localStorage.removeItem('bpg-admin-token');location.reload();
+});
+
+// ----- load -----
+function loadContent(){
+  $('#loadingBox').classList.remove('hidden');
+  return gh(rp()+'/contents/'+CONTENT_PATH+'?ref='+encodeURIComponent(S.branch)).then(function(f){
+    S.contentSha=f.sha;S.content=JSON.parse(b64ToUtf8(f.content));
+    S.content.images=S.content.images||{};S.content.contact=S.content.contact||{};S.content.text=S.content.text||{id:{},en:{}};
+    S.orig=JSON.parse(JSON.stringify(S.content));S.pendingImg={};
+    renderAll();$('#loadingBox').classList.add('hidden');showTab(location.hash.slice(1)||'images');
+  }).catch(function(e){$('#loadingBox').textContent='Gagal memuat content.json: '+e.message;});
+}
+function imgUrl(path){return /^(https?:|data:|blob:)/.test(path)?path:'../'+path;}
+function rawUrl(path){return 'https://raw.githubusercontent.com/'+S.owner+'/'+S.repo+'/'+S.branch+'/'+path;}
+
+// ----- render -----
+function renderAll(){renderImages();renderTexts();renderContact();updateBar();}
+function renderImages(){
+  var g=$('#imgGrid');g.innerHTML='';
+  IMAGES.forEach(function(d){
+    var p=S.pendingImg[d.key],src=p?p.url:imgUrl(S.content.images[d.key]||'');
+    var c=document.createElement('article');c.className='img-card'+(p?' pending':'');
+    c.innerHTML='<div class="img-prev'+(d.kind==='photo'?' photo':'')+(d.dark?' dark':'')+'"><img alt="Pratinjau '+esc(d.title)+'"></div>'+
+      '<div class="img-body"><h3>'+esc(d.title)+(p?' <span class="badge">Baru</span>':'')+'</h3><p>'+esc(d.desc)+'</p>'+
+      (p?'<p>'+esc(p.info)+'</p>':'')+
+      '<div class="img-actions"><label class="btn btn-dark btn-sm" style="margin:0">Ganti gambar<input type="file" accept="image/png,image/jpeg,image/webp" class="hidden"></label>'+
+      (p?'<button type="button" class="btn btn-ghost btn-sm undo">Batalkan</button>':'')+'</div></div>';
+    var im=c.querySelector('img');im.src=src;
+    im.onerror=function(){if(!p&&S.content.images[d.key]&&im.src.indexOf('raw.githubusercontent')<0)im.src=rawUrl(S.content.images[d.key]);};
+    c.querySelector('input').addEventListener('change',function(ev){var f=ev.target.files[0];if(f)pickImage(d,f);ev.target.value='';});
+    var u=c.querySelector('.undo');if(u)u.addEventListener('click',function(){URL.revokeObjectURL(p.url);delete S.pendingImg[d.key];renderImages();updateBar();});
+    g.appendChild(c);
+  });
+}
+function autoGrow(t){t.style.height='auto';t.style.height=(t.scrollHeight+3)+'px';}
+function renderTexts(){
+  var box=$('#textGroups');box.innerHTML='';
+  var keys=Object.keys(S.content.text.id||{});
+  Object.keys(S.content.text.en||{}).forEach(function(k){if(keys.indexOf(k)<0)keys.push(k);});
+  var used={};
+  GROUPS.forEach(function(gr,gi){
+    var ks=keys.filter(function(k){if(used[k]||!gr[1].test(k))return false;used[k]=1;return true;});
+    if(!ks.length)return;
+    var d=document.createElement('details');d.className='group';if(gi===1)d.open=true;
+    d.innerHTML='<summary>'+esc(gr[0])+' <small style="font-weight:400;color:var(--ink-2);margin-left:8px;margin-right:auto">'+ks.length+' teks</small></summary><div class="group-body"></div>';
+    var body=d.querySelector('.group-body');
+    ks.forEach(function(k){
+      var line=document.createElement('div');line.className='tline';
+      line.innerHTML='<div class="lbl">'+(LABELS[k]||esc(k))+'</div>';
+      ['id','en'].forEach(function(l){
+        var w=document.createElement('div');var id='t-'+l+'-'+k.replace(/\./g,'_');
+        w.innerHTML='<label class="lang-tag" for="'+id+'">'+(l==='id'?'INDONESIA':'ENGLISH')+'</label><textarea id="'+id+'" rows="1"></textarea>';
+        var ta=w.querySelector('textarea');ta.value=(S.content.text[l]||{})[k]||'';
+        ta.addEventListener('input',function(){S.content.text[l]=S.content.text[l]||{};S.content.text[l][k]=ta.value;ta.classList.toggle('changed',ta.value!==((S.orig.text[l]||{})[k]||''));autoGrow(ta);updateBar();});
+        line.appendChild(w);
+      });
+      body.appendChild(line);
+    });
+    d.addEventListener('toggle',function(){d.querySelectorAll('textarea').forEach(autoGrow);});
+    box.appendChild(d);
+  });
+  box.querySelectorAll('details[open] textarea').forEach(autoGrow);
+}
+function renderContact(){
+  var box=$('#contactBox');box.innerHTML='';
+  CONTACT.forEach(function(c){
+    var f=document.createElement('div');f.className='field';
+    f.innerHTML='<label for="c-'+c.key+'">'+esc(c.label)+'</label>'+(c.multi?'<textarea id="c-'+c.key+'" rows="3"></textarea>':'<input type="'+(c.type||'text')+'" id="c-'+c.key+'">')+(c.hint?'<div class="hint">'+esc(c.hint)+'</div>':'');
+    var inp=f.querySelector('input,textarea');inp.value=S.content.contact[c.key]||'';
+    inp.addEventListener('input',function(){S.content.contact[c.key]=inp.value;inp.classList.toggle('changed',inp.value!==(S.orig.contact[c.key]||''));updateBar();});
+    box.appendChild(f);
+  });
+}
+
+// ----- images -----
+function loadImg(file){return new Promise(function(res,rej){var u=URL.createObjectURL(file),i=new Image();i.onload=function(){res({img:i,url:u});};i.onerror=function(){URL.revokeObjectURL(u);rej(new Error('File bukan gambar yang valid.'));};i.src=u;});}
+function pickImage(d,file){
+  if(!/^image\/(png|jpeg|webp)$/.test(file.type)){toast('Format harus JPG, PNG, atau WEBP.','bad');return;}
+  if(file.size>20*1024*1024){toast('Ukuran file maksimal 20 MB.','bad');return;}
+  loadImg(file).then(function(o){
+    var max=d.kind==='photo'?1920:d.kind==='icon'?256:1200;
+    var w=o.img.naturalWidth,h=o.img.naturalHeight,sc=Math.min(1,max/Math.max(w,h));
+    var cw=Math.round(w*sc),ch=Math.round(h*sc);
+    var cv=document.createElement('canvas');cv.width=cw;cv.height=ch;var cx=cv.getContext('2d');
+    if(d.kind==='photo'){cx.fillStyle='#fff';cx.fillRect(0,0,cw,ch);}
+    cx.drawImage(o.img,0,0,cw,ch);URL.revokeObjectURL(o.url);
+    var type=d.kind==='photo'?'image/jpeg':'image/png';
+    return new Promise(function(res){cv.toBlob(function(b){res(b);},type,0.85);}).then(function(blob){
+      if(!blob)throw new Error('Gagal memproses gambar.');
+      var old=S.pendingImg[d.key];if(old)URL.revokeObjectURL(old.url);
+      S.pendingImg[d.key]={blob:blob,ext:type==='image/jpeg'?'jpg':'png',url:URL.createObjectURL(blob),info:cw+'×'+ch+' px · '+Math.round(blob.size/1024)+' KB'};
+      renderImages();updateBar();
+    });
+  }).catch(function(e){toast(e.message,'bad');});
+}
+function blobToB64(b){return new Promise(function(res,rej){var r=new FileReader();r.onload=function(){res(String(r.result).split(',')[1]);};r.onerror=rej;r.readAsDataURL(b);});}
+
+// ----- dirty / bar -----
+function changedTexts(){var n=0;['id','en'].forEach(function(l){var a=S.content.text[l]||{},b=S.orig.text[l]||{};Object.keys(a).forEach(function(k){if((a[k]||'')!==(b[k]||''))n++;});});return n;}
+function changedContact(){var n=0;CONTACT.forEach(function(c){if((S.content.contact[c.key]||'')!==(S.orig.contact[c.key]||''))n++;});return n;}
+function dirty(){return !!S.orig&&(Object.keys(S.pendingImg).length+changedTexts()+changedContact())>0;}
+function updateBar(){
+  var i=Object.keys(S.pendingImg).length,t=changedTexts(),c=changedContact(),parts=[];
+  if(i)parts.push(i+' gambar');if(t)parts.push(t+' teks');if(c)parts.push(c+' kontak');
+  $('#pendingText').textContent='Belum disimpan: '+parts.join(', ');
+  $('#saveBar').classList.toggle('show',parts.length>0);
+}
+window.addEventListener('beforeunload',function(e){if(dirty()){e.preventDefault();e.returnValue='';}});
+$('#discardBtn').addEventListener('click',function(){
+  if(!confirm('Batalkan semua perubahan yang belum disimpan?'))return;
+  Object.keys(S.pendingImg).forEach(function(k){URL.revokeObjectURL(S.pendingImg[k].url);});
+  S.content=JSON.parse(JSON.stringify(S.orig));S.pendingImg={};renderAll();
+});
+
+// ----- save (single commit via Git Data API) -----
+function validate(){
+  var wa=String(S.content.contact.wa_number||'').replace(/\D/g,'');
+  if(!/^62\d{8,13}$/.test(wa)){showTab('contact');toast('Nomor WhatsApp harus diawali 62, contoh 6282350248531.','bad');return false;}
+  S.content.contact.wa_number=wa;return true;
+}
+$('#saveBtn').addEventListener('click',function(){
+  if(!validate())return;
+  var btn=$('#saveBtn');btn.disabled=true;btn.innerHTML='<span class="spinner"></span> Menyimpan…';$('#discardBtn').disabled=true;
+  var base,next=JSON.parse(JSON.stringify(S.content)),tree=[],stamp=Date.now();
+  gh(rp()+'/contents/'+CONTENT_PATH+'?ref='+encodeURIComponent(S.branch)).then(function(f){
+    if(f.sha!==S.contentSha&&!confirm('Konten di GitHub sudah diubah sejak halaman ini dibuka (mungkin oleh admin lain). Timpa dengan versi Anda?'))throw new Error('Dibatalkan.');
+    return gh(rp()+'/git/ref/heads/'+encodeURIComponent(S.branch));
+  }).then(function(ref){base=ref.object.sha;return gh(rp()+'/git/commits/'+base);
+  }).then(function(commit){
+    var keys=Object.keys(S.pendingImg);
+    return keys.reduce(function(p,k){return p.then(function(){
+      var it=S.pendingImg[k],path='assets/img/uploads/'+k+'-'+stamp+'.'+it.ext;
+      return blobToB64(it.blob).then(function(b64){return gh(rp()+'/git/blobs',{method:'POST',body:{content:b64,encoding:'base64'}});})
+        .then(function(bl){tree.push({path:path,mode:'100644',type:'blob',sha:bl.sha});next.images[k]=path;});
+    });},Promise.resolve()).then(function(){
+      return gh(rp()+'/git/blobs',{method:'POST',body:{content:utf8ToB64(JSON.stringify(next,null,2)+'\n'),encoding:'base64'}});
+    }).then(function(bl){
+      tree.push({path:CONTENT_PATH,mode:'100644',type:'blob',sha:bl.sha});
+      return gh(rp()+'/git/trees',{method:'POST',body:{base_tree:commit.tree.sha,tree:tree}});
+    });
+  }).then(function(t){
+    var parts=[];if(Object.keys(S.pendingImg).length)parts.push('gambar');if(changedTexts())parts.push('teks');if(changedContact())parts.push('kontak');
+    return gh(rp()+'/git/commits',{method:'POST',body:{message:'Admin: perbarui '+parts.join(', '),tree:t.sha,parents:[base]}});
+  }).then(function(c){return gh(rp()+'/git/refs/heads/'+encodeURIComponent(S.branch),{method:'PATCH',body:{sha:c.sha}});
+  }).then(function(){
+    Object.keys(S.pendingImg).forEach(function(k){var it=S.pendingImg[k];next.images[k+'__preview']=it.url;});
+    var previews={};Object.keys(S.pendingImg).forEach(function(k){previews[next.images[k]]=S.pendingImg[k].url;});
+    Object.keys(next.images).forEach(function(k){if(/__preview$/.test(k))delete next.images[k];});
+    S.content=next;S.orig=JSON.parse(JSON.stringify(next));S.pendingImg={};
+    return gh(rp()+'/contents/'+CONTENT_PATH+'?ref='+encodeURIComponent(S.branch)).then(function(f){S.contentSha=f.sha;}).catch(function(){}).then(function(){
+      renderAll();
+      document.querySelectorAll('#imgGrid img').forEach(function(im,i){var p=S.content.images[IMAGES[i].key];if(previews[p])im.src=previews[p];});
+      toast('<b>Tersimpan.</b> Website akan ter-update dalam ±1–2 menit. Refresh website setelahnya.','ok',7000);
+    });
+  }).catch(function(e){
+    if(e.message!=='Dibatalkan.')toast('Gagal menyimpan: '+esc(e.message)+(e.status===403||e.status===404?' — pastikan token punya izin <b>Contents: Read and write</b>.':''),'bad',8000);
+  }).finally(function(){btn.disabled=false;btn.textContent='Simpan perubahan';$('#discardBtn').disabled=false;});
+});
+
+// ----- tabs -----
+function showTab(n){
+  if(['images','texts','contact'].indexOf(n)<0)n='images';
+  document.querySelectorAll('.tab').forEach(function(t){t.setAttribute('aria-selected',String(t.dataset.tab===n));});
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('hidden',p.id!=='tab-'+n);});
+  if(n==='texts')document.querySelectorAll('#textGroups details[open] textarea').forEach(autoGrow);
+  history.replaceState(null,'',location.pathname+location.search+'#'+n);
+}
+document.querySelectorAll('.tab').forEach(function(t){t.addEventListener('click',function(){showTab(t.dataset.tab);});});
+
+// ----- init -----
+var det=detectRepo();
+$('#owner').value=det.owner;$('#repo').value=det.repo;$('#branch').value=det.branch;
+$('#remember').checked=localStorage.getItem('bpg-admin-remember')==='1';
+if(!det.owner||!det.repo)$('#repoBox').open=true;
+var saved=sessionStorage.getItem('bpg-admin-token')||localStorage.getItem('bpg-admin-token');
+if(saved&&det.owner&&det.repo){S.token=saved;S.owner=det.owner;S.repo=det.repo;S.branch=det.branch;$('#token').value=saved;login();}
+})();
+</script>
+</body>
+</html>
