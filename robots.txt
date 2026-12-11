@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://rizkyyyaw.github.io/banua-prima-geoteknik/sitemap.xml

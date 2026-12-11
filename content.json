@@ -36,7 +36,7 @@
       "hero.eyebrow": "Solusi Geoteknik Terpercaya",
       "hero.title": "Penyelidikan Tanah yang <em>Akurat</em> Untuk Pembangunan yang Aman.",
       "hero.lead": "Mitra terpercaya dalam menyediakan layanan investigasi tanah, pengujian geoteknik, survei, dan konsultasi teknik untuk mendukung pembangunan yang aman, efisien, dan berkelanjutan.",
-      "hero.imgAlt": "Tim CV. Banua Prima Geoteknik melakukan pengeboran tanah di atas rakit di tepi sungai",
+      "hero.imgAlt": "Tim CV. Banua Prima Geoteknik melakukan pengeboran tanah (boring) di lahan basah",
       "hero.badgeT": "Profesional · Akurat · Tepat Waktu",
       "hero.badgeS": "Data akurat, fondasi kuat, konstruksi selamat.",
       "svc.eyebrow": "Layanan Kami",
@@ -65,7 +65,7 @@
       "gal.eyebrow": "Dokumentasi Proyek",
       "gal.title": "Bekerja di berbagai kondisi lapangan.",
       "gal.lead": "Dari perairan, rawa, hingga kawasan perkotaan, tim kami siap turun ke lokasi Anda.",
-      "gal.c1": "Pengeboran di perairan sungai",
+      "gal.c1": "Pengeboran tanah di lahan basah",
       "gal.c2": "Pengeboran tanah (boring)",
       "gal.c3": "Uji lapangan di area perkebunan",
       "gal.c4": "Uji sondir di lahan terbuka",
@@ -81,7 +81,7 @@
       "footer.services": "Layanan",
       "footer.rights": "Hak cipta dilindungi.",
       "wa.msg": "Halo CV. Banua Prima Geoteknik, saya ingin konsultasi mengenai layanan penyelidikan tanah.",
-      "doc.title": "CV. Banua Prima Geoteknik — Solusi Geoteknik Terpercaya",
+      "doc.title": "Jasa Sondir & Soil Investigation Kalimantan | CV. Banua Prima Geoteknik",
       "nav.portfolio": "Portofolio",
       "pf.eyebrow": "Portofolio & Rekam Jejak",
       "pf.title": "Proyek yang telah kami selesaikan.",
@@ -128,7 +128,8 @@
       "gal.c5": "Pengeboran inti (borehole) BH-2",
       "gal.c6": "Uji sondir mekanis",
       "gal.c7": "Tim sondir di lapangan",
-      "contact.email": "Email"
+      "contact.email": "Email",
+      "doc.desc": "Jasa soil investigation, sondir (CPT), borehole, handbore & uji laboratorium tanah di Banjarbaru dan seluruh Kalimantan. 50+ proyek selesai."
     },
     "en": {
       "skip": "Skip to content",
@@ -145,7 +146,7 @@
       "hero.eyebrow": "Trusted Geotechnical Solutions",
       "hero.title": "<em>Accurate</em> soil investigation for safer construction.",
       "hero.lead": "A trusted partner for soil investigation, geotechnical testing, surveys, and engineering consulting that support safe, efficient, and sustainable construction.",
-      "hero.imgAlt": "CV. Banua Prima Geoteknik team drilling soil from a raft on a riverbank",
+      "hero.imgAlt": "CV. Banua Prima Geoteknik crew drilling a soil boring on wet ground",
       "hero.badgeT": "Professional · Accurate · On Time",
       "hero.badgeS": "Accurate data, strong foundations, safe construction.",
       "svc.eyebrow": "Our Services",
@@ -174,7 +175,7 @@
       "gal.eyebrow": "Project Documentation",
       "gal.title": "Working in all kinds of field conditions.",
       "gal.lead": "From waterways and swamps to urban areas, our team is ready to come to your site.",
-      "gal.c1": "Drilling on a river",
+      "gal.c1": "Soil boring on wet ground",
       "gal.c2": "Soil boring",
       "gal.c3": "Field testing on a plantation",
       "gal.c4": "Cone penetration test on open land",
@@ -190,7 +191,7 @@
       "footer.services": "Services",
       "footer.rights": "All rights reserved.",
       "wa.msg": "Hello CV. Banua Prima Geoteknik, I would like to consult about your soil investigation services.",
-      "doc.title": "CV. Banua Prima Geoteknik — Trusted Geotechnical Solutions",
+      "doc.title": "Soil Investigation & CPT Services in Kalimantan | CV. Banua Prima Geoteknik",
       "nav.portfolio": "Portfolio",
       "pf.eyebrow": "Portfolio & Track Record",
       "pf.title": "Projects we have completed.",
@@ -237,7 +238,8 @@
       "gal.c5": "Core drilling at borehole BH-2",
       "gal.c6": "Mechanical cone penetration test",
       "gal.c7": "CPT crew on site",
-      "contact.email": "Email"
+      "contact.email": "Email",
+      "doc.desc": "Soil investigation, CPT (sondir), borehole, hand boring and soil laboratory testing in Banjarbaru and across Kalimantan. 50+ completed projects."
     }
   },
   "portfolio": [
